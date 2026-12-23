@@ -1,0 +1,1692 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+Existe um limite para o volume em uma única sessão? — Biblioteca Científica
+</title>
+
+
+<style>
+
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+    line-height:1.7;
+}
+
+
+/* =========================
+   NAVEGAÇÃO
+========================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 6%;
+
+    background:#0b0b0b;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#18b15a;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:#ccc;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#18b15a;
+}
+
+
+/* =========================
+   CONTEÚDO PRINCIPAL
+========================= */
+
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:80px 20px 100px;
+}
+
+
+.tag{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+
+.back{
+    display:inline-block;
+    margin-bottom:35px;
+
+    color:#888;
+    text-decoration:none;
+
+    font-size:14px;
+
+    transition:.3s;
+}
+
+.back:hover{
+    color:#18b15a;
+}
+
+
+h1{
+    font-size:54px;
+    line-height:1.1;
+    max-width:850px;
+    margin-bottom:20px;
+}
+
+
+.subtitle{
+    color:#aaa;
+    font-size:18px;
+    max-width:760px;
+    margin-bottom:25px;
+}
+
+
+.study-type{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:1px;
+
+    margin-bottom:55px;
+}
+
+
+/* =========================
+   SEÇÕES
+========================= */
+
+.section{
+    margin-bottom:65px;
+}
+
+
+.section-label{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:2px;
+
+    margin-bottom:12px;
+}
+
+
+.section h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+
+.section p{
+    color:#b5b5b5;
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+
+/* =========================
+   RESPOSTA RÁPIDA
+========================= */
+
+.quick-answer{
+    background:#141414;
+
+    border:1px solid #242424;
+
+    border-left:3px solid #18b15a;
+
+    border-radius:10px;
+
+    padding:28px;
+
+    margin-bottom:65px;
+}
+
+
+.quick-answer h2{
+    font-size:23px;
+    margin-bottom:12px;
+}
+
+
+.quick-answer p{
+    color:#d0d0d0;
+    font-size:17px;
+}
+
+
+/* =========================
+   FICHA TÉCNICA
+========================= */
+
+.study-info{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:12px;
+
+    margin-top:25px;
+}
+
+
+.info-box{
+
+    background:#141414;
+
+    border:1px solid #242424;
+
+    border-radius:10px;
+
+    padding:20px;
+}
+
+
+.info-label{
+
+    color:#18b15a;
+
+    font-size:12px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+
+    margin-bottom:7px;
+}
+
+
+.info-value{
+
+    color:#d0d0d0;
+
+    font-size:15px;
+}
+
+
+/* =========================
+   LISTAS
+========================= */
+
+.analysis-list{
+
+    margin-top:20px;
+
+    padding-left:20px;
+}
+
+
+.analysis-list li{
+
+    color:#b5b5b5;
+
+    font-size:17px;
+
+    margin-bottom:12px;
+}
+
+
+/* =========================
+   DESTAQUE
+========================= */
+
+.highlight{
+
+    background:#141414;
+
+    border:1px solid #242424;
+
+    border-radius:10px;
+
+    padding:28px;
+
+    margin-top:25px;
+}
+
+
+.highlight strong{
+
+    color:#18b15a;
+}
+
+
+/* =========================
+   INTERPRETAÇÃO
+========================= */
+
+.not-mean{
+
+    border-left:3px solid #555;
+
+    padding-left:22px;
+}
+
+
+/* =========================
+   ANÁLISE MIKADESH
+========================= */
+
+.analysis{
+
+    background:#111;
+
+    border:1px solid #242424;
+
+    border-radius:12px;
+
+    padding:32px;
+}
+
+
+.analysis h2{
+
+    margin-bottom:18px;
+}
+
+
+/* =========================
+   CONCLUSÃO
+========================= */
+
+.conclusion{
+
+    background:#141414;
+
+    border:1px solid #18b15a;
+
+    border-radius:12px;
+
+    padding:32px;
+}
+
+
+.conclusion h2{
+
+    margin-bottom:18px;
+}
+
+
+/* =========================
+   FONTE
+========================= */
+
+.source{
+
+    background:#141414;
+
+    border:1px solid #242424;
+
+    border-radius:12px;
+
+    padding:28px;
+}
+
+
+.source p{
+
+    font-size:15px;
+
+    color:#aaa;
+
+    margin-bottom:15px;
+}
+
+
+.source a{
+
+    display:inline-block;
+
+    color:#18b15a;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    font-weight:bold;
+}
+
+
+.source a:hover{
+
+    color:#fff;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    border-top:1px solid #222;
+
+    color:#777;
+
+    font-size:13px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media(max-width:800px){
+
+    nav{
+
+        flex-direction:column;
+
+        gap:15px;
+    }
+
+
+    nav ul{
+
+        gap:15px;
+    }
+
+
+    main{
+
+        padding-top:60px;
+    }
+
+
+    h1{
+
+        font-size:40px;
+    }
+
+
+    .section h2{
+
+        font-size:26px;
+    }
+
+
+    .study-info{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVEGAÇÃO
+========================= -->
+
+<nav>
+
+    <div class="logo">
+
+        METODOLOGIA
+        <span>MKS</span>
+
+    </div>
+
+
+    <ul>
+
+        <li>
+            <a href="biblioteca.html">
+                Biblioteca
+            </a>
+        </li>
+
+
+        <li>
+            <a href="consultoria.html">
+                Consultoria
+            </a>
+        </li>
+
+
+        <li>
+            <a href="industries.html">
+                Industries
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- =========================
+     CONTEÚDO PRINCIPAL
+========================= -->
+
+<main>
+
+
+    <div class="tag">
+
+        03 / FREQUÊNCIA DE TREINO
+
+    </div>
+
+
+    <a
+    href="frequencia.html"
+    class="back"
+    >
+
+        ← Voltar para Frequência de Treino
+
+    </a>
+
+
+
+    <!-- =========================
+         TÍTULO
+    ========================= -->
+
+    <h1>
+
+        Existe um limite para o volume em uma única sessão?
+
+    </h1>
+
+
+    <p class="subtitle">
+
+        Uma análise sobre a relação entre a quantidade
+        de séries realizadas em uma sessão de treinamento
+        e os resultados de hipertrofia muscular.
+
+    </p>
+
+
+    <div class="study-type">
+
+        REVISÃO SISTEMÁTICA + META-ANÁLISE • 2020
+
+    </div>
+
+
+
+    <!-- =========================
+         PERGUNTA
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+
+            PERGUNTA INVESTIGADA
+
+        </div>
+
+
+        <h2>
+
+            Realizar mais séries em uma única sessão
+            significa necessariamente obter mais hipertrofia?
+
+        </h2>
+
+
+        <p>
+
+            Quando organizamos um programa de treinamento,
+            não basta considerar apenas a quantidade total
+            de séries realizadas durante a semana.
+
+        </p>
+
+
+        <p>
+
+            Também precisamos observar como esse volume
+            é distribuído entre as sessões de treinamento.
+
+        </p>
+
+
+        <p>
+
+            Uma pessoa pode concentrar uma grande quantidade
+            de séries para determinado grupo muscular em
+            um único treino, enquanto outra pode distribuir
+            parte desse trabalho em sessões diferentes.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    A revisão investigou diferentes
+                    características do treinamento resistido
+                    e identificou se alguma delas ajudava
+                    a explicar as diferenças nos ganhos
+                    de massa muscular.
+
+                </strong>
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         RESPOSTA RÁPIDA
+    ========================= -->
+
+    <div class="quick-answer">
+
+        <h2>
+
+            Resposta rápida
+
+        </h2>
+
+
+        <p>
+
+            Os resultados indicaram que o número de séries
+            realizadas por sessão foi a única característica
+            do treinamento que apresentou uma associação
+            estatisticamente significativa com a variação
+            da hipertrofia na meta-regressão.
+
+        </p>
+
+
+        <p>
+
+            Essa relação apresentou uma direção negativa:
+            um número maior de séries por treino esteve
+            associado a menores ganhos de massa muscular.
+
+        </p>
+
+
+        <p>
+
+            Entretanto, o estudo não estabeleceu um número
+            máximo universal de séries por músculo ou uma
+            quantidade exata a partir da qual o treinamento
+            deixa de produzir resultados.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- =========================
+         FICHA TÉCNICA
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            SOBRE O ESTUDO
+
+        </div>
+
+
+        <h2>
+
+            Ficha técnica
+
+        </h2>
+
+
+        <div class="study-info">
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    AUTORES
+
+                </div>
+
+                <div class="info-value">
+
+                    Pedro J. Benito, Rocío Cupeiro,
+                    Domingo J. Ramos-Campo, Pedro E. Alcaraz
+                    e Jacobo Á. Rubio-Arias
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    ANO
+
+                </div>
+
+                <div class="info-value">
+
+                    2020
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    TIPO DE ESTUDO
+
+                </div>
+
+                <div class="info-value">
+
+                    Revisão sistemática e meta-análise
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    ESTUDOS INCLUÍDOS
+
+                </div>
+
+                <div class="info-value">
+
+                    111 estudos
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    PARTICIPANTES
+
+                </div>
+
+                <div class="info-value">
+
+                    1.927 homens adultos
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    FAIXA ETÁRIA
+
+                </div>
+
+                <div class="info-value">
+
+                    18 a 40 anos
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    BASES DE DADOS
+
+                </div>
+
+                <div class="info-value">
+
+                    PubMed, Web of Science
+                    e Cochrane Library
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    PUBLICAÇÃO
+
+                </div>
+
+                <div class="info-value">
+
+                    International Journal of Environmental
+                    Research and Public Health,
+                    volume 17, artigo 1285
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         METODOLOGIA
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            METODOLOGIA
+
+        </div>
+
+
+        <h2>
+
+            Como a revisão foi realizada?
+
+        </h2>
+
+
+        <p>
+
+            Os pesquisadores realizaram uma busca
+            nas bases PubMed-MEDLINE, Web of Science
+            e Cochrane Library para identificar estudos
+            que investigassem os efeitos do treinamento
+            resistido sobre a massa muscular.
+
+        </p>
+
+
+        <p>
+
+            A busca considerou publicações disponíveis
+            até 10 de maio de 2018. Foram considerados
+            estudos com intervenções de treinamento
+            resistido com duração superior a duas semanas
+            e que apresentassem medidas de massa muscular.
+
+        </p>
+
+
+        <p>
+
+            Inicialmente, foram identificados 4.056 registros.
+            Após a remoção de duplicatas e a aplicação
+            dos critérios de seleção, 111 estudos foram
+            incluídos na análise.
+
+        </p>
+
+
+        <p>
+
+            Ao todo, foram analisados 158 grupos
+            de treinamento e 1.927 participantes.
+
+        </p>
+
+
+        <p>
+
+            Os pesquisadores avaliaram diferentes
+            características dos programas, incluindo
+            frequência semanal, duração, quantidade
+            de exercícios, intensidade, repetições,
+            intervalos e número de séries por sessão.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    Um ponto importante:
+
+                </strong>
+
+                a revisão não foi composta exclusivamente
+                por indivíduos experientes. Os estudos
+                incluídos apresentavam diferentes níveis
+                de experiência, desde pessoas sem
+                treinamento prévio até praticantes
+                altamente experientes.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONCEITO
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            CONCEITO
+
+        </div>
+
+
+        <h2>
+
+            O que significa volume por sessão?
+
+        </h2>
+
+
+        <p>
+
+            O volume por sessão representa a quantidade
+            de trabalho realizada durante um determinado
+            treino.
+
+        </p>
+
+
+        <p>
+
+            No contexto desta revisão, uma das variáveis
+            analisadas foi justamente o número de séries
+            realizadas em cada sessão de treinamento.
+
+        </p>
+
+
+        <p>
+
+            É importante diferenciar duas medidas:
+
+        </p>
+
+
+        <ul class="analysis-list">
+
+            <li>
+
+                <strong>Volume semanal:</strong>
+                quantidade de séries acumuladas ao longo
+                da semana.
+
+            </li>
+
+
+            <li>
+
+                <strong>Volume por sessão:</strong>
+                quantidade de séries realizadas durante
+                um único treino.
+
+            </li>
+
+
+            <li>
+
+                <strong>Distribuição:</strong>
+                maneira como o volume semanal é organizado
+                entre as diferentes sessões.
+
+            </li>
+
+        </ul>
+
+
+        <p>
+
+            Por exemplo, um programa pode concentrar
+            12 séries de determinado grupo muscular
+            em uma única sessão ou distribuir essas
+            mesmas 12 séries em duas sessões de
+            seis séries.
+
+        </p>
+
+
+        <p>
+
+            Embora o volume semanal seja igual,
+            a distribuição do trabalho é diferente.
+
+        </p>
+
+    </section>
+
+
+
+    <!-- =========================
+         RESULTADOS
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            RESULTADOS
+
+        </div>
+
+
+        <h2>
+
+            O que os pesquisadores encontraram?
+
+        </h2>
+
+
+        <p>
+
+            De maneira geral, o treinamento resistido
+            promoveu aumentos significativos de massa
+            muscular nos estudos analisados.
+
+        </p>
+
+
+        <p>
+
+            Considerando as diferentes formas de avaliação
+            de massa muscular utilizadas na revisão,
+            o aumento médio combinado foi de aproximadamente
+            1,53 kg.
+
+        </p>
+
+
+        <p>
+
+            Entretanto, o resultado mais relevante
+            para a pergunta deste estudo apareceu
+            na análise de meta-regressão.
+
+        </p>
+
+
+        <p>
+
+            Os pesquisadores avaliaram diversas
+            características dos programas de treinamento
+            para verificar quais poderiam explicar
+            as diferenças nos resultados de hipertrofia.
+
+        </p>
+
+
+        <p>
+
+            Entre as variáveis analisadas, o número
+            de séries por sessão foi a única característica
+            do treinamento que apresentou uma associação
+            estatisticamente significativa.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    A associação encontrada foi negativa.
+
+                </strong>
+
+                O coeficiente moderador foi de aproximadamente
+                -0,03, com valor de p = 0,041.
+
+                Isso indica que o aumento do número
+                de séries por sessão esteve associado
+                a uma redução nos ganhos de massa muscular
+                observados entre os estudos.
+
+            </p>
+
+        </div>
+
+
+        <p>
+
+            Os pesquisadores também observaram que
+            as intervenções incluídas apresentavam
+            características bastante variadas.
+
+        </p>
+
+
+        <p>
+
+            A duração dos programas variou entre
+            quatro e 24 semanas, enquanto a frequência
+            semanal ficou aproximadamente entre
+            duas e seis sessões.
+
+        </p>
+
+
+        <p>
+
+            Portanto, os resultados representam
+            uma análise ampla de diferentes programas
+            de treinamento, e não uma comparação
+            direta entre dois protocolos específicos
+            de volume por sessão.
+
+        </p>
+
+    </section>
+
+
+
+    <!-- =========================
+         O QUE O ESTUDO NÃO SIGNIFICA
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            INTERPRETAÇÃO
+
+        </div>
+
+
+        <h2>
+
+            O que esse resultado não significa?
+
+        </h2>
+
+
+        <div class="not-mean">
+
+
+            <p>
+
+                O resultado não significa que exista
+                um número exato de séries a partir
+                do qual a hipertrofia deixa de acontecer.
+
+            </p>
+
+
+            <p>
+
+                Também não significa que qualquer
+                treino com muitas séries seja
+                necessariamente ineficiente.
+
+            </p>
+
+
+            <p>
+
+                A revisão não comparou diretamente
+                todos os participantes realizando,
+                por exemplo, cinco, dez, quinze
+                ou vinte séries para o mesmo músculo
+                em uma única sessão.
+
+            </p>
+
+
+            <p>
+
+                Além disso, a variável analisada
+                foi o número de séries por treino.
+                Isso não permite transformar
+                automaticamente o resultado em
+                um limite específico de séries
+                para cada grupo muscular.
+
+            </p>
+
+
+            <p>
+
+                Portanto, seria incorreto utilizar
+                esse estudo isoladamente para afirmar
+                que existe um limite universal
+                de séries por músculo em uma sessão.
+
+            </p>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         LIMITAÇÕES
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            LIMITAÇÕES
+
+        </div>
+
+
+        <h2>
+
+            Quais são as limitações?
+
+        </h2>
+
+
+        <ul class="analysis-list">
+
+
+            <li>
+
+                A análise reuniu estudos com protocolos
+                de treinamento bastante diferentes.
+
+            </li>
+
+
+            <li>
+
+                Os participantes apresentavam níveis
+                variados de experiência com treinamento
+                resistido.
+
+            </li>
+
+
+            <li>
+
+                A revisão incluiu somente homens adultos,
+                limitando a generalização direta
+                dos resultados para mulheres.
+
+            </li>
+
+
+            <li>
+
+                A meta-regressão identifica associações
+                entre características dos estudos
+                e resultados, mas não demonstra
+                necessariamente uma relação de causa
+                e efeito.
+
+            </li>
+
+
+            <li>
+
+                O número de séries por sessão não
+                representa necessariamente o número
+                de séries direcionadas a um único
+                grupo muscular.
+
+            </li>
+
+
+            <li>
+
+                A análise não estabelece um ponto
+                de corte universal para determinar
+                quando o volume por sessão se torna
+                excessivo.
+
+            </li>
+
+
+        </ul>
+
+    </section>
+
+
+
+    <!-- =========================
+         ANÁLISE MIKADESH
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            ANÁLISE MIKADESH
+
+        </div>
+
+
+        <div class="analysis">
+
+
+            <h2>
+
+                Como interpretar este estudo?
+
+            </h2>
+
+
+            <p>
+
+                Este estudo é interessante porque
+                amplia a discussão sobre volume.
+                Normalmente, quando falamos em séries
+                semanais, estamos observando a quantidade
+                total de trabalho acumulada durante
+                a semana.
+
+            </p>
+
+
+            <p>
+
+                Entretanto, a maneira como esse volume
+                é distribuído também merece atenção.
+
+            </p>
+
+
+            <p>
+
+                Imagine dois programas com a mesma
+                quantidade de séries semanais para
+                determinado grupo muscular. Em um deles,
+                praticamente todo o trabalho é realizado
+                em uma única sessão. No outro, o volume
+                é dividido entre duas ou mais sessões.
+
+            </p>
+
+
+            <p>
+
+                A quantidade semanal é a mesma,
+                mas a organização do treinamento
+                não é.
+
+            </p>
+
+
+            <p>
+
+                A associação negativa encontrada
+                nesta revisão sugere que concentrar
+                uma quantidade muito elevada de séries
+                em uma sessão pode não ser a estratégia
+                mais eficiente para maximizar os ganhos
+                de massa muscular.
+
+            </p>
+
+
+            <p>
+
+                Isso pode estar relacionado à capacidade
+                de manter a qualidade do treinamento
+                ao longo da sessão. Conforme o número
+                de séries aumenta, fatores como fadiga
+                acumulada, desempenho e capacidade
+                de sustentar o esforço podem influenciar
+                a execução do restante do treino.
+
+            </p>
+
+
+            <p>
+
+                Porém, é importante separar essa
+                interpretação fisiológica do resultado
+                diretamente demonstrado pela revisão.
+                O estudo identificou uma associação
+                negativa entre séries por sessão
+                e hipertrofia, mas não comprovou
+                especificamente qual mecanismo explica
+                essa relação.
+
+            </p>
+
+
+            <p>
+
+                Outro ponto importante é que não podemos
+                confundir volume total da sessão com
+                volume direcionado a um músculo.
+                Um treino com muitos exercícios e séries
+                distribuídas entre diferentes grupos
+                musculares não equivale necessariamente
+                a realizar todas essas séries para
+                o mesmo músculo.
+
+            </p>
+
+
+            <p>
+
+                Na prática, isso reforça a importância
+                de observar não apenas quantas séries
+                são realizadas na semana, mas também
+                como elas são distribuídas e qual
+                a qualidade do trabalho realizado
+                em cada sessão.
+
+            </p>
+
+
+            <p>
+
+                A frequência de treinamento pode ser
+                uma ferramenta para organizar essa
+                distribuição, especialmente quando
+                existe a necessidade de manter um
+                volume semanal relativamente elevado
+                sem concentrar todo o trabalho
+                em um único treino.
+
+            </p>
+
+
+            <p>
+
+                Portanto, o estudo não determina
+                quantas séries devemos realizar
+                em uma sessão. Ele mostra que
+                a concentração de volume merece
+                atenção quando estamos planejando
+                um programa voltado para hipertrofia.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         CONCLUSÃO
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            CONCLUSÃO
+
+        </div>
+
+
+        <div class="conclusion">
+
+
+            <h2>
+
+                Conclusão da Biblioteca Científica
+
+            </h2>
+
+
+            <p>
+
+                A revisão sistemática com meta-análise
+                de Benito e colaboradores identificou
+                uma associação negativa entre o número
+                de séries realizadas por sessão
+                e os ganhos de massa muscular.
+
+            </p>
+
+
+            <p>
+
+                Entre as características do treinamento
+                avaliadas na meta-regressão, essa foi
+                a única variável que apresentou
+                uma associação estatisticamente
+                significativa com a variação
+                da hipertrofia.
+
+            </p>
+
+
+            <p>
+
+                Esse resultado sugere que concentrar
+                um número muito elevado de séries
+                em uma única sessão pode não ser
+                a melhor estratégia em determinadas
+                situações.
+
+            </p>
+
+
+            <p>
+
+                Entretanto, a revisão não estabelece
+                um limite universal de séries por
+                sessão ou por grupo muscular.
+
+            </p>
+
+
+            <p>
+
+                A principal contribuição do estudo
+                é mostrar que a distribuição do volume
+                merece ser considerada junto com
+                a quantidade total de séries realizadas
+                durante a semana.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         FONTE ORIGINAL
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            FONTE ORIGINAL
+
+        </div>
+
+
+        <div class="source">
+
+
+            <p>
+
+                Benito P. J., Cupeiro R.,
+                Ramos-Campo D. J., Alcaraz P. E.
+                e Rubio-Arias J. Á.
+
+            </p>
+
+
+            <p>
+
+                <strong>
+
+                    A Systematic Review with Meta-Analysis
+                    of the Effect of Resistance Training
+                    on Whole-Body Muscle Growth
+                    in Healthy Adult Males.
+
+                </strong>
+
+            </p>
+
+
+            <p>
+
+                International Journal of Environmental
+                Research and Public Health.
+                2020;17(4):1285.
+
+            </p>
+
+
+            <p>
+
+                DOI: 10.3390/ijerph17041285
+
+            </p>
+
+
+            <a
+            href="https://pubmed.ncbi.nlm.nih.gov/32079265/"
+            target="_blank"
+            >
+
+                → Ver estudo original no PubMed
+
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =========================
+     RODAPÉ
+========================= -->
+
+<footer>
+
+    © 2026 Metodologia MKS
+
+</footer>
+
+
+</body>
+
+</html>
