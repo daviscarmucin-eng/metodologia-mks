@@ -1,0 +1,1332 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>É melhor manter ou variar os exercícios? — Biblioteca Científica</title>
+
+<style>
+
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+    line-height:1.7;
+}
+
+/* =========================
+   NAVEGAÇÃO
+========================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 6%;
+    background:#0b0b0b;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#18b15a;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:#ccc;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#18b15a;
+}
+
+/* =========================
+   CONTEÚDO PRINCIPAL
+========================= */
+
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:80px 20px 100px;
+}
+
+.tag{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+.back{
+    display:inline-block;
+    margin-bottom:35px;
+    color:#888;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+
+.back:hover{
+    color:#18b15a;
+}
+
+h1{
+    font-size:54px;
+    line-height:1.1;
+    max-width:850px;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    color:#aaa;
+    font-size:18px;
+    max-width:760px;
+    margin-bottom:25px;
+}
+
+.study-type{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:1px;
+    margin-bottom:55px;
+}
+
+/* =========================
+   SEÇÕES
+========================= */
+
+.section{
+    margin-bottom:65px;
+}
+
+.section-label{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom:12px;
+}
+
+.section h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.section p{
+    color:#b5b5b5;
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+/* =========================
+   RESPOSTA RÁPIDA
+========================= */
+
+.quick-answer{
+    background:#141414;
+    border:1px solid #242424;
+    border-left:3px solid #18b15a;
+    border-radius:10px;
+    padding:28px;
+    margin-bottom:65px;
+}
+
+.quick-answer h2{
+    font-size:23px;
+    margin-bottom:12px;
+}
+
+.quick-answer p{
+    color:#d0d0d0;
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+/* =========================
+   FICHA TÉCNICA
+========================= */
+
+.study-info{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin-top:25px;
+}
+
+.info-box{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:10px;
+    padding:20px;
+}
+
+.info-label{
+    color:#18b15a;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+    margin-bottom:7px;
+}
+
+.info-value{
+    color:#d0d0d0;
+    font-size:15px;
+}
+
+/* =========================
+   LISTAS
+========================= */
+
+.analysis-list{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+.analysis-list li{
+    color:#b5b5b5;
+    font-size:17px;
+    margin-bottom:12px;
+}
+
+/* =========================
+   DESTAQUE
+========================= */
+
+.highlight{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:10px;
+    padding:28px;
+    margin-top:25px;
+}
+
+.highlight strong{
+    color:#18b15a;
+}
+
+/* =========================
+   INTERPRETAÇÃO
+========================= */
+
+.not-mean{
+    border-left:3px solid #555;
+    padding-left:22px;
+}
+
+/* =========================
+   ANÁLISE MIKADESH
+========================= */
+
+.analysis{
+    background:#111;
+    border:1px solid #242424;
+    border-radius:12px;
+    padding:32px;
+}
+
+.analysis h2{
+    margin-bottom:18px;
+}
+
+/* =========================
+   CONCLUSÃO
+========================= */
+
+.conclusion{
+    background:#141414;
+    border:1px solid #18b15a;
+    border-radius:12px;
+    padding:32px;
+}
+
+.conclusion h2{
+    margin-bottom:18px;
+}
+
+/* =========================
+   FONTE
+========================= */
+
+.source{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:12px;
+    padding:28px;
+}
+
+.source p{
+    font-size:15px;
+    color:#aaa;
+    margin-bottom:15px;
+}
+
+.source a{
+    display:inline-block;
+    color:#18b15a;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.source a:hover{
+    color:#fff;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #222;
+    color:#777;
+    font-size:13px;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media(max-width:800px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        gap:15px;
+    }
+
+    main{
+        padding-top:60px;
+    }
+
+    h1{
+        font-size:40px;
+    }
+
+    .section h2{
+        font-size:26px;
+    }
+
+    .study-info{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVEGAÇÃO
+========================= -->
+
+<nav>
+
+    <div class="logo">
+        METODOLOGIA
+        <span>MKS</span>
+    </div>
+
+    <ul>
+        <li>
+            <a href="biblioteca.html">Biblioteca</a>
+        </li>
+
+        <li>
+            <a href="consultoria.html">Consultoria</a>
+        </li>
+
+        <li>
+            <a href="industries.html">Industries</a>
+        </li>
+    </ul>
+
+</nav>
+
+<!-- =========================
+     CONTEÚDO PRINCIPAL
+========================= -->
+
+<main>
+
+    <div class="tag">
+        06 / FREQUÊNCIA
+    </div>
+
+    <a href="frequencia.html" class="back">
+        ← Voltar para Frequência
+    </a>
+
+    <!-- =========================
+         TÍTULO
+    ========================= -->
+
+    <h1>
+        É melhor manter ou variar os exercícios?
+    </h1>
+
+    <p class="subtitle">
+
+        Uma análise sobre como a seleção e a
+        variação dos exercícios podem influenciar
+        as adaptações musculares, a hipertrofia
+        regional e os ganhos de força.
+
+    </p>
+
+    <div class="study-type">
+        REVISÃO SISTEMÁTICA • 2022
+    </div>
+
+    <!-- =========================
+         PERGUNTA INVESTIGADA
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            PERGUNTA INVESTIGADA
+        </div>
+
+        <h2>
+            Variar os exercícios proporciona
+            mais hipertrofia do que manter
+            uma seleção fixa?
+        </h2>
+
+        <p>
+
+            Na montagem de um programa de
+            treinamento, é comum encontrar
+            diferentes estratégias de seleção
+            de exercícios.
+
+        </p>
+
+        <p>
+
+            Algumas pessoas mantêm praticamente
+            os mesmos movimentos durante meses,
+            buscando progressão de carga,
+            repetições e desempenho.
+
+        </p>
+
+        <p>
+
+            Outras modificam frequentemente
+            os exercícios, procurando novos
+            estímulos e diferentes formas
+            de trabalhar a musculatura.
+
+        </p>
+
+        <p>
+
+            Mas será que trocar os exercícios
+            constantemente realmente proporciona
+            melhores adaptações musculares?
+
+        </p>
+
+        <div class="highlight">
+
+            <p>
+                <strong>
+
+                    A revisão investigou se a
+                    variação dos exercícios pode
+                    proporcionar vantagens para
+                    a hipertrofia muscular e os
+                    ganhos de força em comparação
+                    com a manutenção de exercícios
+                    fixos.
+
+                </strong>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         RESPOSTA RÁPIDA
+    ========================= -->
+
+    <div class="quick-answer">
+
+        <h2>
+            Resposta rápida
+        </h2>
+
+        <p>
+
+            A revisão indica que algum grau
+            de variação sistemática pode
+            favorecer adaptações hipertróficas
+            regionais e determinados ganhos
+            de força dinâmica.
+
+        </p>
+
+        <p>
+
+            Entretanto, isso não significa
+            que trocar exercícios frequentemente
+            seja necessariamente melhor.
+
+        </p>
+
+        <p>
+
+            Variações excessivas, aleatórias
+            ou que oferecem estímulos muito
+            semelhantes podem comprometer
+            as adaptações musculares.
+
+        </p>
+
+        <p>
+
+            Portanto, a variação deve ser
+            planejada de acordo com os objetivos
+            anatômicos e biomecânicos do
+            treinamento.
+
+        </p>
+
+    </div>
+
+    <!-- =========================
+         FICHA TÉCNICA
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            SOBRE O ESTUDO
+        </div>
+
+        <h2>
+            Ficha técnica
+        </h2>
+
+        <div class="study-info">
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    AUTORES
+                </div>
+
+                <div class="info-value">
+
+                    Witalo Kassiano, João Pedro
+                    Nunes, Bruna Costa, Alex S.
+                    Ribeiro, Brad J. Schoenfeld
+                    e Edilson S. Cyrino
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    ANO
+                </div>
+
+                <div class="info-value">
+                    2022
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    TIPO DE ESTUDO
+                </div>
+
+                <div class="info-value">
+                    Revisão sistemática
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    ESTUDOS INCLUÍDOS
+                </div>
+
+                <div class="info-value">
+                    8 estudos
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    PARTICIPANTES
+                </div>
+
+                <div class="info-value">
+                    241 homens jovens
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    BASES DE DADOS
+                </div>
+
+                <div class="info-value">
+
+                    PubMed/MEDLINE,
+                    Scopus e Web of Science
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    QUALIDADE METODOLÓGICA
+                </div>
+
+                <div class="info-value">
+
+                    Classificada como boa
+                    ou excelente pela escala
+                    PEDro
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    DESFECHOS
+                </div>
+
+                <div class="info-value">
+
+                    Hipertrofia muscular
+                    e força
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         METODOLOGIA
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            METODOLOGIA
+        </div>
+
+        <h2>
+            Como a revisão foi realizada?
+        </h2>
+
+        <p>
+
+            Os pesquisadores realizaram uma
+            busca nas bases PubMed/MEDLINE,
+            Scopus e Web of Science para
+            identificar estudos que investigassem
+            os efeitos da variação dos exercícios
+            sobre as adaptações musculares.
+
+        </p>
+
+        <p>
+
+            Foram identificados 8 estudos
+            que atenderam aos critérios de
+            inclusão estabelecidos pelos
+            pesquisadores.
+
+        </p>
+
+        <p>
+
+            A amostra combinada desses estudos
+            foi de 241 participantes, todos
+            homens jovens.
+
+        </p>
+
+        <p>
+
+            Os trabalhos selecionados foram
+            avaliados quanto à qualidade
+            metodológica por meio da escala
+            PEDro, sendo classificados como
+            bons ou excelentes.
+
+        </p>
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+                    Um detalhe importante:
+                </strong>
+
+                a revisão reuniu estudos com
+                diferentes estratégias de
+                variação dos exercícios.
+                Portanto, seus resultados não
+                representam uma única frequência
+                ou um único modelo de substituição
+                dos movimentos.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         CONCEITO
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            CONCEITO
+        </div>
+
+        <h2>
+            O que significa variar os exercícios?
+        </h2>
+
+        <p>
+
+            A variação de exercícios consiste
+            em modificar a seleção dos movimentos
+            utilizados no treinamento resistido.
+
+        </p>
+
+        <p>
+
+            Essa mudança pode acontecer de
+            diferentes maneiras, não sendo
+            necessariamente uma substituição
+            completa de todos os exercícios.
+
+        </p>
+
+        <p>
+            Entre as possibilidades estão:
+        </p>
+
+        <ul class="analysis-list">
+
+            <li>
+
+                Modificar o exercício mantendo
+                um padrão de movimento semelhante.
+
+            </li>
+
+            <li>
+
+                Alternar exercícios multiarticulares
+                e monoarticulares.
+
+            </li>
+
+            <li>
+
+                Utilizar movimentos com diferentes
+                características biomecânicas.
+
+            </li>
+
+            <li>
+
+                Modificar a seleção de exercícios
+                entre sessões ou ao longo das
+                semanas de treinamento.
+
+            </li>
+
+            <li>
+
+                Selecionar movimentos que enfatizem
+                diferentes regiões de um mesmo
+                grupo muscular.
+
+            </li>
+
+        </ul>
+
+        <p>
+
+            O ponto central é que exercícios
+            diferentes podem apresentar
+            características mecânicas distintas,
+            mesmo quando trabalham o mesmo
+            grupo muscular.
+
+        </p>
+
+    </section>
+
+    <!-- =========================
+         RESULTADOS
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            RESULTADOS
+        </div>
+
+        <h2>
+            O que os pesquisadores encontraram?
+        </h2>
+
+        <p>
+
+            A revisão indica que a variação
+            dos exercícios pode influenciar
+            tanto a hipertrofia muscular
+            quanto os ganhos de força.
+
+        </p>
+
+        <p>
+
+            Entretanto, os efeitos dependem
+            da maneira como essa variação
+            é realizada.
+
+        </p>
+
+        <h2>
+            1. Variação sistemática
+        </h2>
+
+        <p>
+
+            A utilização planejada de exercícios
+            com características anatômicas
+            e biomecânicas diferentes pode
+            favorecer adaptações hipertróficas
+            em regiões específicas da musculatura.
+
+        </p>
+
+        <p>
+
+            Isso sugere que selecionar movimentos
+            com diferentes características
+            mecânicas pode ampliar a distribuição
+            do estímulo dentro de um mesmo
+            grupo muscular.
+
+        </p>
+
+        <h2>
+            2. Variação excessiva ou aleatória
+        </h2>
+
+        <p>
+
+            A revisão também aponta que mudanças
+            excessivas e sem planejamento podem
+            comprometer as adaptações musculares.
+
+        </p>
+
+        <p>
+
+            Isso pode acontecer quando os
+            exercícios são modificados com
+            frequência muito elevada ou quando
+            as substituições oferecem estímulos
+            redundantes.
+
+        </p>
+
+        <h2>
+            3. Ganhos de força
+        </h2>
+
+        <p>
+
+            Para o desenvolvimento da força,
+            a especificidade do treinamento
+            também precisa ser considerada.
+
+        </p>
+
+        <p>
+
+            Quando o objetivo é melhorar o
+            desempenho em determinado exercício,
+            esse movimento deve permanecer
+            presente de maneira regular
+            no programa.
+
+        </p>
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+                    Principal resultado:
+                </strong>
+
+                variar pode ser interessante
+                quando a mudança possui uma
+                finalidade clara. Entretanto,
+                a troca constante de exercícios
+                não representa, por si só,
+                uma estratégia superior.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         INTERPRETAÇÃO
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            INTERPRETAÇÃO
+        </div>
+
+        <h2>
+            O que esse estudo não significa
+        </h2>
+
+        <div class="not-mean">
+
+            <p>
+
+                A revisão não demonstra que
+                variar exercícios seja sempre
+                superior a manter uma seleção
+                fixa.
+
+            </p>
+
+            <p>
+
+                Também não estabelece uma
+                frequência ideal de substituição,
+                como trocar os exercícios a cada
+                semana, mês ou bloco de treinamento.
+
+            </p>
+
+            <p>
+
+                Da mesma forma, não significa
+                que seja necessário utilizar
+                muitos exercícios diferentes
+                para estimular adequadamente
+                um músculo.
+
+            </p>
+
+            <p>
+
+                A conclusão está relacionada
+                à organização da variação:
+                ela deve ser sistemática,
+                planejada e fundamentada em
+                características anatômicas
+                e biomecânicas.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         LIMITAÇÕES
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            LIMITAÇÕES
+        </div>
+
+        <h2>
+            Quais são as limitações da revisão?
+        </h2>
+
+        <p>
+
+            Apesar de apresentar informações
+            relevantes, a revisão possui
+            limitações que precisam ser
+            consideradas na interpretação
+            dos resultados.
+
+        </p>
+
+        <ul class="analysis-list">
+
+            <li>
+
+                Apenas 8 estudos atenderam
+                aos critérios de inclusão.
+
+            </li>
+
+            <li>
+
+                A amostra combinada foi de
+                241 participantes.
+
+            </li>
+
+            <li>
+
+                Todos os participantes dos
+                estudos incluídos eram homens
+                jovens.
+
+            </li>
+
+            <li>
+
+                Os estudos utilizaram diferentes
+                estratégias de variação, o que
+                dificulta estabelecer uma regra
+                única para todos os programas
+                de treinamento.
+
+            </li>
+
+            <li>
+
+                A revisão não estabelece um
+                intervalo universal para a
+                substituição dos exercícios.
+
+            </li>
+
+        </ul>
+
+        <p>
+
+            Portanto, os resultados devem
+            ser interpretados considerando
+            as características da amostra
+            e a diversidade dos protocolos
+            analisados.
+
+        </p>
+
+    </section>
+
+    <!-- =========================
+         ANÁLISE MIKADESH
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            ANÁLISE MIKADESH
+        </div>
+
+        <div class="analysis">
+
+            <h2>
+                O que isso representa na prática?
+            </h2>
+
+            <p>
+
+                A principal contribuição dessa
+                revisão é mostrar que a seleção
+                dos exercícios não deve ser
+                tratada como uma escolha aleatória.
+
+            </p>
+
+            <p>
+
+                Dois exercícios podem trabalhar
+                o mesmo grupo muscular, mas
+                apresentar diferenças importantes
+                na posição das articulações,
+                na trajetória do movimento
+                e na distribuição das demandas
+                mecânicas.
+
+            </p>
+
+            <p>
+
+                Isso abre espaço para uma
+                organização mais estratégica
+                do treinamento, na qual a
+                seleção dos exercícios considera
+                quais regiões musculares se
+                pretende estimular.
+
+            </p>
+
+            <p>
+
+                Por outro lado, manter exercícios
+                por um período suficiente também
+                permite acompanhar a progressão
+                de desempenho, observar a
+                resposta individual e desenvolver
+                consistência na execução.
+
+            </p>
+
+            <p>
+
+                Existe, portanto, uma diferença
+                entre variar com propósito e
+                simplesmente trocar exercícios
+                para produzir uma sensação de
+                novidade.
+
+            </p>
+
+            <div class="highlight">
+
+                <p>
+
+                    <strong>
+                        Aplicação prática:
+                    </strong>
+
+                    a seleção dos exercícios
+                    deve ser estável o suficiente
+                    para permitir progressão
+                    e avaliação, mas flexível
+                    o suficiente para incorporar
+                    variações que ofereçam
+                    características mecânicas
+                    relevantes.
+
+                </p>
+
+            </div>
+
+            <p>
+
+                A ideia não é maximizar a
+                quantidade de exercícios,
+                mas escolher movimentos que
+                contribuam de maneira complementar
+                para o objetivo do programa.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         CONCLUSÃO
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            CONCLUSÃO
+        </div>
+
+        <div class="conclusion">
+
+            <h2>
+                Conclusão da Biblioteca Científica
+            </h2>
+
+            <p>
+
+                A revisão sistemática de
+                Kassiano e colaboradores indica
+                que a variação dos exercícios
+                pode influenciar as adaptações
+                de hipertrofia e força.
+
+            </p>
+
+            <p>
+
+                Uma variação planejada e
+                sistemática pode favorecer
+                adaptações hipertróficas
+                regionais e determinados
+                ganhos de força dinâmica.
+
+            </p>
+
+            <p>
+
+                Entretanto, mudanças excessivas,
+                aleatórias ou redundantes podem
+                comprometer os resultados.
+
+            </p>
+
+            <p>
+
+                Portanto, não existe necessidade
+                de trocar constantemente os
+                exercícios. A variação deve
+                possuir uma justificativa
+                anatômica, biomecânica ou
+                relacionada ao objetivo
+                específico do treinamento.
+
+            </p>
+
+            <p>
+
+                Mais importante do que variar
+                por variar é compreender
+                o motivo de cada exercício
+                estar presente no programa.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         FONTE ORIGINAL
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+            FONTE ORIGINAL
+        </div>
+
+        <div class="source">
+
+            <p>
+
+                Kassiano W., Nunes J. P.,
+                Costa B., Ribeiro A. S.,
+                Schoenfeld B. J. e
+                Cyrino E. S.
+
+            </p>
+
+            <p>
+
+                <strong>
+
+                    Does Varying Resistance
+                    Exercises Promote Superior
+                    Muscle Hypertrophy and
+                    Strength Gains?
+                    A Systematic Review.
+
+                </strong>
+
+            </p>
+
+            <p>
+
+                Journal of Strength and
+                Conditioning Research.
+                2022;36(6):1753–1762.
+
+            </p>
+
+            <p>
+                DOI: 10.1519/JSC.0000000000004258
+            </p>
+
+            <a
+            href="https://pubmed.ncbi.nlm.nih.gov/35438660/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >
+
+                → Ver estudo original no PubMed
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- =========================
+     RODAPÉ
+========================= -->
+
+<footer>
+    © 2026 Metodologia MKS
+</footer>
+
+</body>
+</html>
