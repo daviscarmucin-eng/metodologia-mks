@@ -1,0 +1,906 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frequência, recuperação e desempenho — Biblioteca Científica</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+    line-height:1.7;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 6%;
+    background:#0b0b0b;
+    border-bottom:1px solid #222;
+}
+
+.logo{font-size:20px;font-weight:bold;}
+.logo span{color:#18b15a;}
+
+nav ul{display:flex;gap:30px;list-style:none;}
+nav a{
+    color:#ccc;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+nav a:hover{color:#18b15a;}
+
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:80px 20px 100px;
+}
+
+.tag{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+.back{
+    display:inline-block;
+    margin-bottom:35px;
+    color:#888;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+.back:hover{color:#18b15a;}
+
+h1{
+    font-size:54px;
+    line-height:1.1;
+    max-width:850px;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    color:#aaa;
+    font-size:18px;
+    max-width:760px;
+    margin-bottom:25px;
+}
+
+.study-type{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:1px;
+    margin-bottom:55px;
+}
+
+.section{margin-bottom:65px;}
+
+.section-label{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom:12px;
+}
+
+.section h2{font-size:30px;margin-bottom:20px;}
+
+.section p{
+    color:#b5b5b5;
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+.quick-answer{
+    background:#141414;
+    border:1px solid #242424;
+    border-left:3px solid #18b15a;
+    border-radius:10px;
+    padding:28px;
+    margin-bottom:65px;
+}
+
+.quick-answer h2{font-size:23px;margin-bottom:12px;}
+.quick-answer p{color:#d0d0d0;font-size:17px;}
+
+.study-info{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin-top:25px;
+}
+
+.info-box{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:10px;
+    padding:20px;
+}
+
+.info-label{
+    color:#18b15a;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+    margin-bottom:7px;
+}
+
+.info-value{color:#d0d0d0;font-size:15px;}
+
+.analysis-list{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+.analysis-list li{
+    color:#b5b5b5;
+    font-size:17px;
+    margin-bottom:12px;
+}
+
+.highlight{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:10px;
+    padding:28px;
+    margin-top:25px;
+}
+
+.highlight strong{color:#18b15a;}
+
+.not-mean{
+    border-left:3px solid #555;
+    padding-left:22px;
+}
+
+.analysis{
+    background:#111;
+    border:1px solid #242424;
+    border-radius:12px;
+    padding:32px;
+}
+
+.analysis h2{margin-bottom:18px;}
+
+.conclusion{
+    background:#141414;
+    border:1px solid #18b15a;
+    border-radius:12px;
+    padding:32px;
+}
+
+.conclusion h2{margin-bottom:18px;}
+
+.source{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:12px;
+    padding:28px;
+}
+
+.source p{
+    font-size:15px;
+    color:#aaa;
+    margin-bottom:15px;
+}
+
+.source a{
+    display:inline-block;
+    color:#18b15a;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.source a:hover{color:#fff;}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #222;
+    color:#777;
+    font-size:13px;
+}
+
+@media(max-width:800px){
+    nav{flex-direction:column;gap:15px;}
+    nav ul{gap:15px;}
+    main{padding-top:60px;}
+    h1{font-size:40px;}
+    .section h2{font-size:26px;}
+    .study-info{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        METODOLOGIA
+        <span>MKS</span>
+    </div>
+
+    <ul>
+        <li><a href="biblioteca.html">Biblioteca</a></li>
+        <li><a href="consultoria.html">Consultoria</a></li>
+        <li><a href="industries.html">Industries</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <div class="tag">05 / FREQUÊNCIA</div>
+
+    <a href="frequencia.html" class="back">
+        ← Voltar para Frequência
+    </a>
+
+    <!-- TÍTULO -->
+
+    <h1>
+        Frequência, recuperação e desempenho
+    </h1>
+
+    <p class="subtitle">
+        Uma análise abrangente sobre como diferentes
+        variáveis da prescrição do treinamento resistido
+        influenciam a hipertrofia, a força muscular e
+        a capacidade funcional.
+    </p>
+
+    <div class="study-type">
+        REVISÃO GUARDA-CHUVA • 2024
+    </div>
+
+    <!-- PERGUNTA INVESTIGADA -->
+
+    <section class="section">
+
+        <div class="section-label">PERGUNTA INVESTIGADA</div>
+
+        <h2>
+            A frequência semanal influencia a hipertrofia
+            ou seus efeitos aparecem principalmente na força?
+        </h2>
+
+        <p>
+            A frequência de treinamento é uma das variáveis
+            mais discutidas na organização de um programa
+            de musculação.
+        </p>
+
+        <p>
+            Algumas pessoas defendem que estimular um músculo
+            várias vezes por semana favorece o crescimento
+            muscular. Outras entendem que a frequência tem
+            pouca importância quando o volume semanal é
+            mantido igual.
+        </p>
+
+        <p>
+            Mas a frequência não é a única variável envolvida.
+            Carga, volume, ordem dos exercícios e outras
+            características da prescrição também podem
+            influenciar os resultados.
+        </p>
+
+        <div class="highlight">
+            <p>
+                <strong>
+                    Os pesquisadores reuniram evidências de
+                    diferentes revisões sistemáticas para
+                    investigar como as variáveis do treinamento
+                    resistido afetam massa muscular, força e
+                    função física.
+                </strong>
+            </p>
+        </div>
+
+    </section>
+
+    <!-- RESPOSTA RÁPIDA -->
+
+    <div class="quick-answer">
+
+        <h2>Resposta rápida</h2>
+
+        <p>
+            A revisão encontrou evidências de que a frequência
+            semanal pode influenciar os ganhos de força,
+            mas não demonstrou uma influência independente
+            consistente sobre a hipertrofia muscular.
+        </p>
+
+        <p>
+            Isso significa que aumentar a frequência não
+            garante, por si só, maior crescimento muscular
+            quando o volume de treinamento é equivalente.
+        </p>
+
+        <p>
+            Entretanto, distribuir o volume semanal em mais
+            sessões pode ser uma estratégia útil para organizar
+            o treinamento e permitir a realização do trabalho
+            planejado.
+        </p>
+
+    </div>
+
+    <!-- FICHA TÉCNICA -->
+
+    <section class="section">
+
+        <div class="section-label">SOBRE O ESTUDO</div>
+
+        <h2>Ficha técnica</h2>
+
+        <div class="study-info">
+
+            <div class="info-box">
+                <div class="info-label">AUTORES</div>
+                <div class="info-value">
+                    Jonathan C. McLeod, Brad S. Currier,
+                    Caroline V. Lowisz e Stuart M. Phillips
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-label">ANO</div>
+                <div class="info-value">
+                    2024 (publicação on-line em 2023)
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-label">TIPO DE ESTUDO</div>
+                <div class="info-value">
+                    Revisão guarda-chuva (umbrella review)
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-label">REVISÕES INCLUÍDAS</div>
+                <div class="info-value">
+                    44 revisões sistemáticas
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-label">POPULAÇÃO</div>
+                <div class="info-value">
+                    Adultos saudáveis com mais de 18 anos
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-label">ÁREA DE INVESTIGAÇÃO</div>
+                <div class="info-value">
+                    Prescrição do treinamento resistido
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-label">PERIÓDICO</div>
+                <div class="info-value">
+                    Journal of Sport and Health Science
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-label">DESFECHOS</div>
+                <div class="info-value">
+                    Massa muscular, força e função física
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- METODOLOGIA -->
+
+    <section class="section">
+
+        <div class="section-label">METODOLOGIA</div>
+
+        <h2>Como a revisão foi realizada?</h2>
+
+        <p>
+            Os pesquisadores realizaram uma revisão guarda-chuva,
+            também conhecida como umbrella review.
+        </p>
+
+        <p>
+            Diferentemente de uma revisão sistemática tradicional,
+            que reúne estudos primários, esse tipo de investigação
+            reúne revisões sistemáticas já publicadas sobre
+            diferentes aspectos de um mesmo tema.
+        </p>
+
+        <p>
+            Neste caso, o objetivo foi analisar como diferentes
+            variáveis da prescrição do treinamento resistido
+            influenciam os resultados relacionados à massa
+            muscular, força e função física em adultos saudáveis.
+        </p>
+
+        <div class="highlight">
+            <p>
+                <strong>
+                    A revisão reuniu 44 revisões sistemáticas.
+                </strong>
+                Os autores também avaliaram a qualidade
+                metodológica das revisões incluídas por meio
+                da ferramenta AMSTAR.
+            </p>
+        </div>
+
+        <p>
+            Entre as variáveis investigadas estavam frequência
+            semanal, volume, carga, ordem dos exercícios,
+            intervalo entre séries, periodização e outras
+            características da execução do treinamento.
+        </p>
+
+    </section>
+
+    <!-- CONCEITO -->
+
+    <section class="section">
+
+        <div class="section-label">CONCEITO</div>
+
+        <h2>O que significa frequência de treinamento?</h2>
+
+        <p>
+            A frequência representa quantas vezes determinado
+            músculo ou grupo muscular é treinado dentro de
+            um período, geralmente uma semana.
+        </p>
+
+        <ul class="analysis-list">
+
+            <li>
+                Uma vez por semana: o músculo recebe uma
+                sessão de treinamento semanal.
+            </li>
+
+            <li>
+                Duas vezes por semana: o estímulo é distribuído
+                em duas sessões.
+            </li>
+
+            <li>
+                Três vezes por semana: o músculo é trabalhado
+                em três sessões ao longo da semana.
+            </li>
+
+        </ul>
+
+        <p>
+            É importante separar frequência de volume.
+            Enquanto a frequência representa quantas vezes
+            o músculo é treinado, o volume pode ser representado
+            pelo número de séries realizadas.
+        </p>
+
+        <p>
+            Por exemplo, realizar 12 séries em uma sessão
+            ou distribuir essas mesmas 12 séries em três
+            sessões representa frequências diferentes,
+            mas o mesmo número total de séries semanais.
+        </p>
+
+        <div class="highlight">
+            <p>
+                <strong>
+                    A frequência pode modificar a distribuição
+                    do trabalho sem necessariamente modificar
+                    a quantidade total de trabalho semanal.
+                </strong>
+            </p>
+        </div>
+
+    </section>
+
+    <!-- RESULTADOS -->
+
+    <section class="section">
+
+        <div class="section-label">RESULTADOS</div>
+
+        <h2>O que os pesquisadores encontraram?</h2>
+
+        <p>
+            A revisão identificou 44 revisões sistemáticas
+            e analisou a influência de diferentes variáveis
+            sobre os resultados do treinamento resistido.
+        </p>
+
+        <p>
+            De maneira geral, o treinamento resistido foi
+            consistentemente associado a melhorias na massa
+            muscular, força e função física quando comparado
+            à ausência de exercício.
+        </p>
+
+        <p>
+            Quando os pesquisadores analisaram especificamente
+            a frequência semanal, encontraram evidências de
+            influência sobre os ganhos de força muscular.
+        </p>
+
+        <p>
+            Entretanto, as evidências disponíveis não
+            demonstraram que a frequência, isoladamente,
+            produzisse diferenças consistentes na hipertrofia.
+        </p>
+
+        <div class="highlight">
+            <p>
+                <strong>
+                    O principal resultado para a hipertrofia:
+                </strong>
+                a frequência semanal não apresentou uma
+                influência independente consistente sobre
+                o aumento da massa muscular.
+            </p>
+        </div>
+
+        <p>
+            A revisão também identificou que o volume de
+            treinamento, representado pelo número de séries,
+            influenciou tanto os resultados de força quanto
+            os de hipertrofia.
+        </p>
+
+        <p>
+            Já a carga utilizada, a frequência semanal e
+            a ordem dos exercícios apareceram relacionadas
+            aos ganhos de força.
+        </p>
+
+    </section>
+
+    <!-- INTERPRETAÇÃO -->
+
+    <section class="section">
+
+        <div class="section-label">INTERPRETAÇÃO</div>
+
+        <h2>
+            Por que a frequência pode influenciar a força
+            sem necessariamente aumentar a hipertrofia?
+        </h2>
+
+        <p>
+            A força muscular não depende exclusivamente
+            do tamanho do músculo.
+        </p>
+
+        <p>
+            Ela também envolve adaptações neurais,
+            coordenação, habilidade técnica e familiaridade
+            com os movimentos utilizados no treinamento.
+        </p>
+
+        <p>
+            Por isso, uma frequência maior pode oferecer
+            mais oportunidades de praticar determinados
+            exercícios e desenvolver o desempenho neles.
+        </p>
+
+        <p>
+            Entretanto, isso não significa que aumentar
+            o número de sessões produza automaticamente
+            maior crescimento muscular.
+        </p>
+
+        <div class="highlight">
+            <p>
+                <strong>
+                    Uma frequência maior pode ser útil para
+                    distribuir o treinamento e favorecer
+                    adaptações de força, sem necessariamente
+                    representar um estímulo hipertrófico maior.
+                </strong>
+            </p>
+        </div>
+
+        <p>
+            Essa interpretação também depende de como o
+            volume é distribuído. Se aumentar a frequência
+            permitir realizar mais séries semanais com
+            qualidade, o resultado pode ser diferente de
+            simplesmente aumentar a frequência mantendo
+            todo o restante igual.
+        </p>
+
+    </section>
+
+    <!-- O QUE NÃO SIGNIFICA -->
+
+    <section class="section not-mean">
+
+        <div class="section-label">
+            O QUE ESTE ESTUDO NÃO SIGNIFICA
+        </div>
+
+        <h2>O que não podemos concluir?</h2>
+
+        <ul class="analysis-list">
+
+            <li>
+                Não significa que a frequência de treinamento
+                seja irrelevante.
+            </li>
+
+            <li>
+                Não significa que treinar um músculo apenas
+                uma vez por semana seja sempre a melhor opção.
+            </li>
+
+            <li>
+                Não significa que aumentar a frequência
+                nunca possa favorecer a hipertrofia.
+            </li>
+
+            <li>
+                Não significa que frequência e volume sejam
+                variáveis independentes em qualquer programa.
+            </li>
+
+            <li>
+                Não significa que os resultados de força
+                sejam explicados exclusivamente pela frequência.
+            </li>
+
+            <li>
+                Não significa que exista uma frequência
+                semanal universalmente ideal para todas
+                as pessoas.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- LIMITAÇÕES -->
+
+    <section class="section">
+
+        <div class="section-label">LIMITAÇÕES</div>
+
+        <h2>Onde devemos ter cuidado?</h2>
+
+        <p>
+            Uma revisão guarda-chuva permite observar um
+            conjunto amplo de evidências, mas também depende
+            da qualidade e das características das revisões
+            que foram incluídas.
+        </p>
+
+        <ul class="analysis-list">
+
+            <li>
+                As 44 revisões não investigaram exclusivamente
+                a frequência de treinamento.
+            </li>
+
+            <li>
+                A quantidade de estudos e a qualidade das
+                evidências variaram entre as diferentes
+                variáveis analisadas.
+            </li>
+
+            <li>
+                Algumas conclusões foram limitadas pela
+                disponibilidade de estudos e pela
+                heterogeneidade dos protocolos.
+            </li>
+
+            <li>
+                A revisão investigou diferentes resultados,
+                incluindo massa muscular, força e função física,
+                que não devem ser tratados como se fossem
+                a mesma adaptação.
+            </li>
+
+            <li>
+                A ausência de evidência consistente de
+                superioridade não significa que todas as
+                frequências produzam resultados idênticos
+                em qualquer situação.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- ANÁLISE MIKADESH -->
+
+    <section class="section">
+
+        <div class="section-label">ANÁLISE MIKADESH</div>
+
+        <div class="analysis">
+
+            <h2>Como interpretar este estudo?</h2>
+
+            <p>
+                Este trabalho é interessante porque amplia
+                a discussão sobre frequência para além
+                da hipertrofia.
+            </p>
+
+            <p>
+                Muitas vezes, quando falamos sobre quantas
+                vezes devemos treinar determinado músculo,
+                a discussão fica restrita à ideia de que
+                uma frequência maior necessariamente gera
+                mais crescimento muscular.
+            </p>
+
+            <p>
+                A revisão mostra que essa relação não é
+                tão simples. A frequência semanal apareceu
+                relacionada aos ganhos de força, mas não
+                demonstrou influência independente consistente
+                sobre a hipertrofia.
+            </p>
+
+            <p>
+                Isso ajuda a compreender que frequência
+                também é uma ferramenta de organização
+                do treinamento.
+            </p>
+
+            <p>
+                Imagine um programa com 12 séries semanais
+                para determinado grupo muscular. Essas
+                séries podem ser realizadas em uma sessão,
+                divididas em duas ou distribuídas em três
+                dias.
+            </p>
+
+            <p>
+                A quantidade semanal permanece igual,
+                mas a distribuição do trabalho muda.
+                Essa organização pode influenciar a duração
+                das sessões, a recuperação entre estímulos
+                e a qualidade da execução.
+            </p>
+
+            <p>
+                Portanto, não devemos escolher uma frequência
+                apenas porque um número parece superior
+                ao outro. É necessário considerar o volume
+                semanal, a capacidade de recuperação,
+                o desempenho e a organização geral da rotina.
+            </p>
+
+            <p>
+                A frequência ideal é aquela que permite
+                organizar o treinamento de maneira eficiente,
+                respeitando as necessidades e a capacidade
+                de recuperação de cada indivíduo.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONCLUSÃO -->
+
+    <section class="section">
+
+        <div class="section-label">CONCLUSÃO</div>
+
+        <div class="conclusion">
+
+            <h2>Conclusão da Biblioteca Científica</h2>
+
+            <p>
+                A revisão guarda-chuva de McLeod e colaboradores
+                reuniu 44 revisões sistemáticas para analisar
+                diferentes variáveis da prescrição do
+                treinamento resistido.
+            </p>
+
+            <p>
+                Os resultados indicaram que a frequência
+                semanal pode influenciar os ganhos de força,
+                mas não apresentou influência independente
+                consistente sobre a hipertrofia muscular.
+            </p>
+
+            <p>
+                Isso reforça a importância de diferenciar
+                frequência e volume. Aumentar o número
+                de sessões não significa necessariamente
+                aumentar o estímulo hipertrófico.
+            </p>
+
+            <p>
+                Entretanto, distribuir o volume semanal
+                em diferentes sessões pode ser uma estratégia
+                útil para organizar o treinamento, controlar
+                o trabalho realizado por sessão e favorecer
+                o desempenho.
+            </p>
+
+            <p>
+                Portanto, a frequência deve ser entendida
+                como uma variável de organização e prescrição,
+                e não como um fator que, isoladamente,
+                determina a hipertrofia.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FONTE ORIGINAL -->
+
+    <section class="section">
+
+        <div class="section-label">FONTE ORIGINAL</div>
+
+        <div class="source">
+
+            <p>
+                McLeod J. C., Currier B. S.,
+                Lowisz C. V. e Phillips S. M.
+            </p>
+
+            <p>
+                <strong>
+                    The influence of resistance exercise
+                    training prescription variables on
+                    skeletal muscle mass, strength, and
+                    physical function in healthy adults:
+                    An umbrella review.
+                </strong>
+            </p>
+
+            <p>
+                Journal of Sport and Health Science.
+                2024;13(1):47–60.
+            </p>
+
+            <p>
+                DOI: 10.1016/j.jshs.2023.06.005
+            </p>
+
+            <a
+                href="https://pubmed.ncbi.nlm.nih.gov/37385345/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                → Ver estudo original no PubMed
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Metodologia MKS
+</footer>
+
+</body>
+</html>
