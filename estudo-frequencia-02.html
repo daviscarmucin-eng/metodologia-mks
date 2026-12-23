@@ -1,0 +1,1865 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+A frequência importa quando o volume é igual? — Biblioteca Científica
+</title>
+
+
+<style>
+
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+    line-height:1.7;
+}
+
+
+/* =========================
+   NAVEGAÇÃO
+========================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 6%;
+    background:#0b0b0b;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#18b15a;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:#ccc;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#18b15a;
+}
+
+
+/* =========================
+   CONTEÚDO PRINCIPAL
+========================= */
+
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:80px 20px 100px;
+}
+
+.tag{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+.back{
+    display:inline-block;
+    margin-bottom:35px;
+    color:#888;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+
+.back:hover{
+    color:#18b15a;
+}
+
+h1{
+    font-size:54px;
+    line-height:1.1;
+    max-width:850px;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    color:#aaa;
+    font-size:18px;
+    max-width:760px;
+    margin-bottom:25px;
+}
+
+.study-type{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:1px;
+    margin-bottom:55px;
+}
+
+
+/* =========================
+   SEÇÕES
+========================= */
+
+.section{
+    margin-bottom:65px;
+}
+
+.section-label{
+    color:#18b15a;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom:12px;
+}
+
+.section h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.section p{
+    color:#b5b5b5;
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+
+/* =========================
+   RESPOSTA RÁPIDA
+========================= */
+
+.quick-answer{
+    background:#141414;
+    border:1px solid #242424;
+    border-left:3px solid #18b15a;
+    border-radius:10px;
+    padding:28px;
+    margin-bottom:65px;
+}
+
+.quick-answer h2{
+    font-size:23px;
+    margin-bottom:12px;
+}
+
+.quick-answer p{
+    color:#d0d0d0;
+    font-size:17px;
+}
+
+
+/* =========================
+   FICHA TÉCNICA
+========================= */
+
+.study-info{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin-top:25px;
+}
+
+.info-box{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:10px;
+    padding:20px;
+}
+
+.info-label{
+    color:#18b15a;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+    margin-bottom:7px;
+}
+
+.info-value{
+    color:#d0d0d0;
+    font-size:15px;
+}
+
+
+/* =========================
+   LISTAS
+========================= */
+
+.analysis-list{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+.analysis-list li{
+    color:#b5b5b5;
+    font-size:17px;
+    margin-bottom:12px;
+}
+
+
+/* =========================
+   DESTAQUE
+========================= */
+
+.highlight{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:10px;
+    padding:28px;
+    margin-top:25px;
+}
+
+.highlight strong{
+    color:#18b15a;
+}
+
+
+/* =========================
+   INTERPRETAÇÃO
+========================= */
+
+.not-mean{
+    border-left:3px solid #555;
+    padding-left:22px;
+}
+
+
+/* =========================
+   ANÁLISE MIKADESH
+========================= */
+
+.analysis{
+    background:#111;
+    border:1px solid #242424;
+    border-radius:12px;
+    padding:32px;
+}
+
+.analysis h2{
+    margin-bottom:18px;
+}
+
+
+/* =========================
+   CONCLUSÃO
+========================= */
+
+.conclusion{
+    background:#141414;
+    border:1px solid #18b15a;
+    border-radius:12px;
+    padding:32px;
+}
+
+.conclusion h2{
+    margin-bottom:18px;
+}
+
+
+/* =========================
+   FONTE
+========================= */
+
+.source{
+    background:#141414;
+    border:1px solid #242424;
+    border-radius:12px;
+    padding:28px;
+}
+
+.source p{
+    font-size:15px;
+    color:#aaa;
+    margin-bottom:15px;
+}
+
+.source a{
+    display:inline-block;
+    color:#18b15a;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.source a:hover{
+    color:#fff;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #222;
+    color:#777;
+    font-size:13px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media(max-width:800px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        gap:15px;
+    }
+
+    main{
+        padding-top:60px;
+    }
+
+    h1{
+        font-size:40px;
+    }
+
+    .section h2{
+        font-size:26px;
+    }
+
+    .study-info{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVEGAÇÃO
+========================= -->
+
+<nav>
+
+    <div class="logo">
+
+        METODOLOGIA
+        <span>MKS</span>
+
+    </div>
+
+
+    <ul>
+
+        <li>
+            <a href="biblioteca.html">
+                Biblioteca
+            </a>
+        </li>
+
+
+        <li>
+            <a href="consultoria.html">
+                Consultoria
+            </a>
+        </li>
+
+
+        <li>
+            <a href="industries.html">
+                Industries
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- =========================
+     CONTEÚDO PRINCIPAL
+========================= -->
+
+<main>
+
+
+    <div class="tag">
+
+        02 / FREQUÊNCIA DE TREINO
+
+    </div>
+
+
+    <a
+    href="frequencia.html"
+    class="back"
+    >
+
+        ← Voltar para Frequência de Treino
+
+    </a>
+
+
+
+    <!-- =========================
+         TÍTULO
+    ========================= -->
+
+    <h1>
+
+        A frequência importa quando o volume é igual?
+
+    </h1>
+
+
+    <p class="subtitle">
+
+        Uma análise experimental sobre os efeitos
+        de distribuir o mesmo volume semanal de
+        treinamento em duas ou quatro sessões,
+        investigando possíveis diferenças na
+        hipertrofia muscular e na força.
+
+    </p>
+
+
+    <div class="study-type">
+
+        ENSAIO CLÍNICO RANDOMIZADO • 2022
+
+    </div>
+
+
+
+    <!-- =========================
+         PERGUNTA
+    ========================= -->
+
+    <section class="section">
+
+        <div class="section-label">
+
+            PERGUNTA INVESTIGADA
+
+        </div>
+
+
+        <h2>
+
+            Distribuir o mesmo volume semanal em
+            mais sessões produz maiores ganhos
+            musculares e de força?
+
+        </h2>
+
+
+        <p>
+
+            Uma das principais discussões sobre
+            frequência de treinamento é entender
+            se estimular um músculo mais vezes
+            durante a semana pode favorecer
+            suas adaptações.
+
+        </p>
+
+
+        <p>
+
+            Entretanto, existe uma dificuldade
+            importante nessa comparação: quando
+            aumentamos a frequência, também
+            podemos acabar aumentando o volume
+            total realizado.
+
+        </p>
+
+
+        <p>
+
+            Para investigar melhor essa questão,
+            os pesquisadores compararam dois
+            programas com o mesmo volume semanal,
+            mas com diferentes quantidades de
+            sessões.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    O objetivo foi verificar se
+                    realizar o mesmo trabalho
+                    semanal em quatro sessões,
+                    em vez de duas, produziria
+                    maiores adaptações musculares
+                    e de força.
+
+                </strong>
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         RESPOSTA RÁPIDA
+    ========================= -->
+
+    <div class="quick-answer">
+
+        <h2>
+
+            Resposta rápida
+
+        </h2>
+
+
+        <p>
+
+            Não. Após nove semanas de treinamento,
+            os pesquisadores não encontraram
+            diferenças significativas entre os
+            grupos que treinavam duas ou quatro
+            vezes por semana.
+
+        </p>
+
+
+        <p>
+
+            Ambos os grupos apresentaram melhorias
+            na massa magra, na espessura muscular
+            do vasto lateral e na força máxima.
+
+        </p>
+
+
+        <p>
+
+            Entretanto, essas melhorias foram
+            semelhantes entre os grupos, mesmo
+            com diferentes frequências de
+            treinamento.
+
+        </p>
+
+
+        <p>
+
+            Portanto, neste protocolo, aumentar
+            a frequência de duas para quatro
+            sessões semanais não proporcionou
+            uma vantagem adicional quando o
+            volume e a carga semanal foram
+            mantidos equivalentes.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- =========================
+         FICHA TÉCNICA
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            SOBRE O ESTUDO
+
+        </div>
+
+
+        <h2>
+
+            Ficha técnica
+
+        </h2>
+
+
+        <div class="study-info">
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    AUTORES
+
+                </div>
+
+                <div class="info-value">
+
+                    Håvard Hamarsland,
+                    Hermann Moen,
+                    Ole Johannes Skaar,
+                    Preben Wahlstrøm Jorang,
+                    Håvard Sæterøy Rødahl e
+                    Bent R. Rønnestad
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    ANO
+
+                </div>
+
+                <div class="info-value">
+
+                    2022
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    TIPO DE ESTUDO
+
+                </div>
+
+                <div class="info-value">
+
+                    Ensaio clínico randomizado
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    PARTICIPANTES
+
+                </div>
+
+                <div class="info-value">
+
+                    21 indivíduos treinados
+                    (11 homens e 10 mulheres)
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    DURAÇÃO
+
+                </div>
+
+                <div class="info-value">
+
+                    9 semanas
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    GRUPOS ANALISADOS
+
+                </div>
+
+                <div class="info-value">
+
+                    Frequência moderada: 13 participantes.
+                    Frequência alta: 8 participantes.
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    FREQUÊNCIAS COMPARADAS
+
+                </div>
+
+                <div class="info-value">
+
+                    2 sessões semanais versus
+                    4 sessões semanais
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+
+                    PUBLICAÇÃO
+
+                </div>
+
+                <div class="info-value">
+
+                    Frontiers in Physiology,
+                    volume 12, artigo 789403
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         METODOLOGIA
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            METODOLOGIA
+
+        </div>
+
+
+        <h2>
+
+            Como o experimento foi realizado?
+
+        </h2>
+
+
+        <p>
+
+            Inicialmente, 34 indivíduos com
+            experiência em treinamento resistido
+            participaram do processo de seleção
+            e foram distribuídos aleatoriamente
+            entre dois grupos.
+
+        </p>
+
+
+        <p>
+
+            Após desistências e exclusões durante
+            o acompanhamento, 21 participantes
+            completaram o estudo e foram incluídos
+            na análise final.
+
+        </p>
+
+
+        <p>
+
+            O treinamento teve duração de nove
+            semanas e envolveu um programa
+            progressivo de resistência para
+            o corpo inteiro.
+
+        </p>
+
+
+        <p>
+
+            A principal diferença entre os grupos
+            estava na distribuição das sessões:
+
+        </p>
+
+
+        <ul class="analysis-list">
+
+            <li>
+
+                Grupo de frequência moderada:
+                duas sessões semanais.
+
+            </li>
+
+
+            <li>
+
+                Grupo de frequência alta:
+                quatro sessões semanais.
+
+            </li>
+
+        </ul>
+
+
+        <p>
+
+            A quantidade total de séries e a
+            carga de treinamento semanal foram
+            mantidas equivalentes entre os grupos.
+            Dessa maneira, o grupo de frequência
+            alta realizava aproximadamente metade
+            do volume por sessão.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    A principal diferença experimental:
+
+                </strong>
+
+                os dois grupos realizavam o mesmo
+                volume semanal, mas um distribuía
+                esse trabalho em duas sessões e
+                o outro em quatro.
+
+            </p>
+
+        </div>
+
+
+        <p>
+
+            O programa utilizou exercícios como
+            agachamento, hack squat, supino,
+            chest press, puxada e remada.
+
+        </p>
+
+
+        <p>
+
+            A prescrição de repetições também
+            progrediu ao longo do experimento:
+            12RM nas três primeiras semanas,
+            10RM nas três semanas seguintes
+            e 8RM nas três últimas.
+
+        </p>
+
+
+        <p>
+
+            As sessões foram supervisionadas,
+            com intervalos de quatro minutos
+            entre as séries. Os participantes
+            também receberam suplementação
+            proteica padronizada após os treinos,
+            com ajustes nos dias seguintes para
+            equilibrar a ingestão entre os grupos.
+
+        </p>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         CONCEITO
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            CONCEITO
+
+        </div>
+
+
+        <h2>
+
+            O que significa igualar o volume semanal?
+
+        </h2>
+
+
+        <p>
+
+            Igualar o volume semanal significa
+            manter a quantidade total de trabalho
+            realizado durante a semana equivalente
+            entre os grupos comparados.
+
+        </p>
+
+
+        <p>
+
+            Imagine um programa que utiliza
+            12 séries semanais para determinado
+            grupo muscular.
+
+        </p>
+
+
+        <ul class="analysis-list">
+
+            <li>
+
+                Duas sessões: 6 séries em cada treino.
+
+            </li>
+
+
+            <li>
+
+                Quatro sessões: 3 séries em cada treino.
+
+            </li>
+
+        </ul>
+
+
+        <p>
+
+            Nesse exemplo, a quantidade semanal
+            de séries permanece em 12. O que
+            muda é a distribuição desse trabalho
+            ao longo da semana.
+
+        </p>
+
+
+        <p>
+
+            Essa distinção é fundamental para
+            estudar a frequência, pois permite
+            investigar se a quantidade de sessões
+            exerce alguma influência independente
+            do volume total realizado.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    Frequência e volume são variáveis
+                    diferentes:
+
+                </strong>
+
+                a frequência representa quantas
+                sessões são realizadas, enquanto
+                o volume representa a quantidade
+                de trabalho acumulada.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         RESULTADOS
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            RESULTADOS
+
+        </div>
+
+
+        <h2>
+
+            O que os pesquisadores encontraram?
+
+        </h2>
+
+
+        <p>
+
+            Os dois grupos apresentaram aumentos
+            na massa magra, na massa magra dos
+            membros e do tronco, além de aumento
+            na espessura muscular do vasto lateral.
+
+        </p>
+
+
+        <p>
+
+            Entretanto, não foram encontradas
+            diferenças significativas entre os
+            grupos em nenhuma das medidas
+            analisadas de crescimento muscular.
+
+        </p>
+
+
+        <p>
+
+            Isso significa que o grupo que
+            treinava quatro vezes por semana
+            não apresentou uma vantagem
+            significativa sobre o grupo que
+            treinava duas vezes.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    Espessura muscular do vasto lateral:
+
+                </strong>
+
+                o aumento médio foi de aproximadamente
+                0,51 cm no grupo de quatro sessões
+                e 0,48 cm no grupo de duas sessões.
+                A diferença entre os grupos não
+                foi estatisticamente significativa.
+
+            </p>
+
+        </div>
+
+
+        <p>
+
+            Em relação à força, ambos os grupos
+            também melhoraram o desempenho nos
+            testes de uma repetição máxima (1RM).
+
+        </p>
+
+
+        <p>
+
+            Foram avaliados os exercícios
+            agachamento, hack squat, supino
+            e chest press.
+
+        </p>
+
+
+        <p>
+
+            Novamente, não foram observadas
+            diferenças significativas entre
+            as frequências de treinamento.
+
+        </p>
+
+
+        <p>
+
+            Os pesquisadores também investigaram
+            se exercícios mais complexos,
+            como agachamento e supino,
+            poderiam apresentar maior benefício
+            com a frequência elevada.
+
+        </p>
+
+
+        <p>
+
+            Essa hipótese também não foi
+            confirmada: o grupo que treinava
+            quatro vezes por semana não
+            apresentou uma vantagem específica
+            nesses exercícios.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    Resultado central:
+
+                </strong>
+
+                quando o volume semanal e a carga
+                foram mantidos equivalentes,
+                duas e quatro sessões semanais
+                produziram adaptações semelhantes
+                de hipertrofia e força neste estudo.
+
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         INTERPRETAÇÃO
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            INTERPRETAÇÃO
+
+        </div>
+
+
+        <h2>
+
+            Mais sessões significam mais estímulo?
+
+        </h2>
+
+
+        <p>
+
+            Uma das hipóteses que justificam
+            frequências maiores é a possibilidade
+            de estimular repetidamente os processos
+            envolvidos na síntese de proteínas
+            musculares.
+
+        </p>
+
+
+        <p>
+
+            A partir dessa ideia, poderia parecer
+            interessante distribuir o treinamento
+            em mais sessões para produzir mais
+            oportunidades de estímulo durante
+            a semana.
+
+        </p>
+
+
+        <p>
+
+            Entretanto, os resultados deste
+            experimento não demonstraram uma
+            vantagem adicional de quatro sessões
+            quando comparadas a duas, considerando
+            o mesmo volume semanal.
+
+        </p>
+
+
+        <div class="highlight">
+
+            <p>
+
+                <strong>
+
+                    O ponto importante:
+
+                </strong>
+
+                aumentar a quantidade de sessões
+                não significa automaticamente
+                aumentar o resultado hipertrófico
+                quando a quantidade total de
+                trabalho permanece equivalente.
+
+            </p>
+
+        </div>
+
+
+        <p>
+
+            Isso também ajuda a entender por que
+            a frequência deve ser analisada
+            considerando a organização completa
+            do treinamento.
+
+        </p>
+
+
+        <p>
+
+            Dividir o volume em mais sessões pode
+            ser uma estratégia interessante para
+            reduzir a quantidade de trabalho
+            concentrada em cada treino.
+
+        </p>
+
+
+        <p>
+
+            Porém, essa divisão não precisa
+            representar uma vantagem direta
+            em hipertrofia quando o volume
+            semanal já está igualado.
+
+        </p>
+
+
+        <p>
+
+            Outro resultado interessante foi
+            a diferença de evolução entre
+            exercícios mais complexos e
+            exercícios em máquinas.
+
+        </p>
+
+
+        <p>
+
+            Os exercícios menos familiares aos
+            participantes apresentaram aumentos
+            relativos de força maiores em algumas
+            comparações. Os autores discutem
+            que a familiaridade com o exercício
+            pode ter influenciado essas diferenças.
+
+        </p>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         O QUE NÃO SIGNIFICA
+    ========================= -->
+
+    <section class="section not-mean">
+
+
+        <div class="section-label">
+
+            O QUE ESTE ESTUDO NÃO SIGNIFICA
+
+        </div>
+
+
+        <h2>
+
+            O que não podemos concluir?
+
+        </h2>
+
+
+        <ul class="analysis-list">
+
+            <li>
+
+                Não significa que duas sessões
+                semanais sejam sempre superiores
+                a quatro.
+
+            </li>
+
+
+            <li>
+
+                Não significa que frequências
+                maiores sejam inúteis para
+                organizar o treinamento.
+
+            </li>
+
+
+            <li>
+
+                Não significa que todas as
+                distribuições de volume produzam
+                exatamente a mesma resposta
+                em qualquer indivíduo.
+
+            </li>
+
+
+            <li>
+
+                Não significa que o volume
+                por sessão seja irrelevante.
+
+            </li>
+
+
+            <li>
+
+                Não significa que os resultados
+                possam ser automaticamente
+                generalizados para iniciantes,
+                atletas de elite ou todos os
+                protocolos de treinamento.
+
+            </li>
+
+
+            <li>
+
+                Não significa que a frequência
+                não possa influenciar outros
+                aspectos, como duração das sessões,
+                organização e recuperação.
+
+            </li>
+
+
+        </ul>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         LIMITAÇÕES
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            LIMITAÇÕES
+
+        </div>
+
+
+        <h2>
+
+            Onde devemos ter cuidado?
+
+        </h2>
+
+
+        <p>
+
+            Apesar de apresentar um controle
+            interessante das variáveis de
+            treinamento, o estudo possui
+            limitações importantes.
+
+        </p>
+
+
+        <ul class="analysis-list">
+
+            <li>
+
+                A amostra final foi pequena:
+                apenas 21 participantes
+                completaram o experimento.
+
+            </li>
+
+
+            <li>
+
+                O grupo de duas sessões contou
+                com 13 participantes, enquanto
+                o grupo de quatro sessões contou
+                com apenas 8.
+
+            </li>
+
+
+            <li>
+
+                A intervenção teve duração
+                de nove semanas, um período
+                relativamente curto para
+                investigar adaptações musculares
+                de longo prazo.
+
+            </li>
+
+
+            <li>
+
+                A espessura muscular foi medida
+                no vasto lateral, em um ponto
+                específico. Isso não permite
+                identificar todas as possíveis
+                alterações regionais do músculo.
+
+            </li>
+
+
+            <li>
+
+                A ausência de diferenças
+                estatísticas não comprova que
+                as duas frequências sejam
+                perfeitamente equivalentes
+                em qualquer contexto.
+
+            </li>
+
+
+            <li>
+
+                Os resultados estão relacionados
+                ao protocolo específico utilizado,
+                incluindo exercícios, cargas,
+                volume e características
+                dos participantes.
+
+            </li>
+
+        </ul>
+
+
+        <p>
+
+            Os próprios autores destacam que
+            intervenções mais longas e estudos
+            com amostras maiores podem ajudar
+            a identificar diferenças menores
+            entre frequências de treinamento.
+
+        </p>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         ANÁLISE MIKADESH
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            ANÁLISE MIKADESH
+
+        </div>
+
+
+        <div class="analysis">
+
+
+            <h2>
+
+                Como interpretar este estudo?
+
+            </h2>
+
+
+            <p>
+
+                Este ensaio clínico complementa
+                muito bem a revisão sistemática
+                anterior, porque apresenta uma
+                comparação experimental direta
+                entre duas frequências de
+                treinamento.
+
+            </p>
+
+
+            <p>
+
+                Enquanto o primeiro estudo
+                reuniu resultados de diferentes
+                pesquisas, aqui temos um protocolo
+                específico em que os pesquisadores
+                controlaram a quantidade de
+                trabalho semanal e modificaram
+                a distribuição das sessões.
+
+            </p>
+
+
+            <p>
+
+                O resultado reforça uma ideia
+                importante: não devemos confundir
+                a quantidade de vezes que treinamos
+                com a quantidade total de estímulo
+                acumulado durante a semana.
+
+            </p>
+
+
+            <p>
+
+                Imagine uma pessoa que realiza
+                16 séries semanais para determinado
+                grupo muscular. Ela pode distribuir
+                esse trabalho em duas sessões
+                ou em quatro, mantendo a mesma
+                quantidade total de séries.
+
+            </p>
+
+
+            <p>
+
+                A simples divisão desse volume
+                em mais sessões não garante
+                maiores ganhos de hipertrofia.
+
+            </p>
+
+
+            <p>
+
+                Isso não significa que a distribuição
+                seja indiferente na prática.
+                Uma sessão com muitas séries
+                pode apresentar características
+                diferentes de uma sessão menor,
+                especialmente em relação à
+                fadiga acumulada e à qualidade
+                do trabalho realizado.
+
+            </p>
+
+
+            <p>
+
+                Entretanto, precisamos separar
+                essas possíveis vantagens
+                organizacionais de uma vantagem
+                hipertrófica comprovada.
+
+            </p>
+
+
+            <p>
+
+                Outro aspecto interessante é que
+                os participantes melhoraram tanto
+                a força quanto as medidas de
+                crescimento muscular nos dois
+                grupos. Portanto, não foi necessário
+                utilizar quatro sessões semanais
+                para observar adaptações positivas
+                nesse protocolo.
+
+            </p>
+
+
+            <p>
+
+                Para a prescrição, isso oferece
+                flexibilidade. A frequência pode
+                ser escolhida de acordo com a
+                quantidade de volume planejada,
+                a disponibilidade de tempo,
+                a duração das sessões e a capacidade
+                de recuperação.
+
+            </p>
+
+
+            <p>
+
+                A decisão não precisa partir
+                da ideia de que mais sessões
+                necessariamente significam
+                mais hipertrofia.
+
+            </p>
+
+
+            <p>
+
+                Em conjunto com a revisão de 2019,
+                este experimento fortalece a
+                interpretação de que o volume
+                semanal possui papel central
+                quando analisamos a relação
+                entre frequência e hipertrofia.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         CONCLUSÃO
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            CONCLUSÃO
+
+        </div>
+
+
+        <div class="conclusion">
+
+
+            <h2>
+
+                Conclusão da Biblioteca Científica
+
+            </h2>
+
+
+            <p>
+
+                O ensaio clínico de Hamarsland
+                e colaboradores (2022) não
+                encontrou diferenças significativas
+                na hipertrofia muscular ou nos
+                ganhos de força entre indivíduos
+                que realizaram duas ou quatro
+                sessões semanais, mantendo
+                o volume e a carga semanal
+                equivalentes.
+
+            </p>
+
+
+            <p>
+
+                Ambos os grupos apresentaram
+                adaptações positivas durante
+                as nove semanas de treinamento.
+
+            </p>
+
+
+            <p>
+
+                Dessa forma, aumentar a frequência
+                semanal não demonstrou proporcionar
+                uma vantagem adicional quando
+                a quantidade de trabalho semanal
+                foi mantida equivalente.
+
+            </p>
+
+
+            <p>
+
+                A frequência deve ser entendida
+                como uma ferramenta para distribuir
+                o volume e organizar o programa,
+                e não como uma garantia isolada
+                de maiores resultados.
+
+            </p>
+
+
+            <p>
+
+                Em síntese, mais sessões não
+                significam necessariamente mais
+                hipertrofia. A distribuição do
+                treinamento precisa ser analisada
+                dentro do contexto completo
+                da prescrição.
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         FONTE ORIGINAL
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+
+            FONTE ORIGINAL
+
+        </div>
+
+
+        <div class="source">
+
+
+            <p>
+
+                Hamarsland H.,
+                Moen H.,
+                Skaar O. J.,
+                Jorang P. W.,
+                Rødahl H. S. e
+                Rønnestad B. R.
+
+            </p>
+
+
+            <p>
+
+                <strong>
+
+                    Equal-Volume Strength Training
+                    With Different Training Frequencies
+                    Induces Similar Muscle Hypertrophy
+                    and Strength Improvement in
+                    Trained Participants.
+
+                </strong>
+
+            </p>
+
+
+            <p>
+
+                Frontiers in Physiology.
+                2022;12:789403.
+
+            </p>
+
+
+            <p>
+
+                DOI: 10.3389/fphys.2021.789403
+
+            </p>
+
+
+            <a
+            href="https://pubmed.ncbi.nlm.nih.gov/35069251/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >
+
+                → Ver estudo original no PubMed
+
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =========================
+     RODAPÉ
+========================= -->
+
+<footer>
+
+    © 2026 Metodologia MKS
+
+</footer>
+
+
+</body>
+
+</html>
