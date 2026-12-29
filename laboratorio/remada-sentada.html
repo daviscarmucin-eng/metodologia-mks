@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remada Sentada — Laboratório de Biomecânica MKS</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-exercise="remada-sentada">
+  <header class="topbar">
+    <a class="brand" href="../laboratorio.html" aria-label="Laboratório de Biomecânica MKS">
+      <span class="brand__logo">METODOLOGIA <span style="color:#18b15a">MKS</span></span><span class="brand__divider"></span>
+      <span class="brand__title">Laboratório de Biomecânica</span>
+    </a>
+    <nav class="topnav" aria-label="Navegação principal">
+      <a href="../biblioteca.html"><span class="topnav__icon">▣</span>Biblioteca</a>
+      <a href="../consultoria.html"><span class="topnav__icon">◆</span>Consultoria</a>
+      <a href="../industries.html"><span class="topnav__icon">⚙</span>Indústrias</a>
+    </nav>
+  </header>
+
+  <div class="lab-shell">
+    <aside class="side-rail" aria-hidden="true">
+      <svg class="side-rail__figure" viewBox="0 0 320 300" role="img" aria-label="Logo do Laboratório de Biomecânica: halter inclinado a 45 graus">
+        <line x1="35" y1="260" x2="300" y2="260" stroke="#d0d0d0" stroke-width="5"/>
+        <line x1="35" y1="260" x2="112" y2="183" stroke="#d0d0d0" stroke-width="5"/>
+        <path d="M185 260 A150 150 0 0 0 141 154" fill="none" stroke="#18b15a" stroke-width="5"/>
+        <text x="202" y="248" fill="#18b15a" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">45°</text>
+        <g transform="rotate(-45 175 145)">
+          <rect x="52" y="78" width="28" height="134" rx="7" fill="#d0d0d0"/>
+          <rect x="88" y="58" width="30" height="174" rx="7" fill="#0b0b0b" stroke="#d0d0d0" stroke-width="3"/>
+          <rect x="118" y="132" width="84" height="26" fill="#18b15a"/>
+          <rect x="202" y="58" width="30" height="174" rx="7" fill="#0b0b0b" stroke="#d0d0d0" stroke-width="3"/>
+          <rect x="240" y="78" width="28" height="134" rx="7" fill="#d0d0d0"/>
+        </g>
+      </svg>
+      <p class="side-rail__slogan">Conhecimento<br>que constrói<br><strong>resultados.</strong></p>
+    </aside>
+
+    <main class="lab-main">
+      <div class="page-heading">
+        <div>
+          <div class="eyebrow">Laboratório de Biomecânica</div>
+          <h1>Remada Sentada</h1>
+          <p>Entenda a biomecânica por trás de cada movimento.</p>
+        </div>
+        <div class="page-heading__line"></div>
+      </div>
+
+      <section class="lab-grid">
+        <article class="panel stage" aria-labelledby="stage-title">
+          <h2 class="panel__title" id="stage-title">Análise 2D</h2>
+          <div class="stage__canvas">
+            <svg viewBox="0 0 820 520" role="img" aria-labelledby="svg-title svg-desc">
+              <title id="svg-title">Representação esquemática lateral da remada sentada</title>
+              <desc id="svg-desc">Boneco sentado puxando o cabo, com ângulos de referência do ombro e do cotovelo.</desc>
+              <text class="angle-label" x="28" y="118">Ângulo do</text>
+              <text class="angle-label" x="28" y="143">ombro</text>
+              <text class="angle-value" data-shoulder-angle x="28" y="190">32°</text>
+              <text class="angle-label" x="28" y="282">Flexão do</text>
+              <text class="angle-label" x="28" y="307">cotovelo</text>
+              <text class="angle-value" data-elbow-angle x="28" y="354">87°</text>
+
+              <path class="angle-arc" d="M300 150 A105 105 0 0 0 292 330"/>
+              <path class="angle-arc" d="M365 335 A72 72 0 0 0 455 300"/>
+              <circle class="figure-line" cx="365" cy="105" r="48"/>
+              <line class="figure-line" data-trunk x1="350" y1="155" x2="330" y2="335"/>
+              <line class="figure-line" data-upper-arm x1="342" y1="205" x2="407" y2="282"/>
+              <line class="figure-line" data-forearm x1="407" y1="282" x2="505" y2="282"/>
+              <line class="figure-line" x1="330" y1="335" x2="520" y2="365"/>
+              <line class="figure-line" x1="520" y1="365" x2="590" y2="465"/>
+              <circle class="joint" data-shoulder-joint cx="342" cy="205" r="12"/>
+              <circle class="joint" data-elbow-joint cx="407" cy="282" r="12"/>
+              <circle class="joint" data-hand-joint cx="505" cy="282" r="11"/>
+              <path class="figure-thin" data-handle d="M488 262v40"/>
+              <circle class="joint" cx="330" cy="335" r="12"/>
+              <circle class="joint" cx="520" cy="365" r="12"/>
+
+              <path class="figure-thin" d="M190 390h250M225 390v72M405 390v72M170 462h560"/>
+              <line class="figure-thin" data-cable x1="505" y1="282" x2="690" y2="282"/>
+              <circle class="figure-thin" cx="690" cy="282" r="28"/>
+              <circle class="joint" cx="690" cy="282" r="7"/>
+              <path class="figure-thin" d="M745 70v392M770 70v392"/>
+              <path class="force-arrow" data-force-arrow d="M610 205H520"/>
+              <path data-force-head d="M520 205l34-20v40Z" fill="#18b15a"/>
+            </svg>
+          </div>
+        </article>
+
+        <div class="lab-stack">
+          <article class="panel">
+            <h2 class="panel__title panel__title--icon"><span class="panel__icon">ⓘ</span>O que acontece no movimento?</h2>
+            <p data-explanation>Predomina a extensão do ombro, com maior demanda relativa estimada do latíssimo do dorso.</p>
+          </article>
+
+          <article class="panel" aria-labelledby="muscle-title">
+            <h2 class="panel__title panel__title--icon" id="muscle-title"><span class="panel__icon">◆</span>Participação muscular</h2>
+            <div class="muscle-list">
+              <div class="muscle-row" data-muscle="latissimus">
+                <span>Latíssimo do Dorso</span>
+                <span class="muscle-track"><span class="muscle-fill" style="--value:82%;--color:#18b15a;display:block"></span></span>
+                <span class="muscle-level">Alta</span>
+              </div>
+              <div class="muscle-row" data-muscle="middle-trapezius">
+                <span>Trapézio Médio</span>
+                <span class="muscle-track"><span class="muscle-fill" style="--value:70%;--color:#3f7f5c;display:block"></span></span>
+                <span class="muscle-level">Alta</span>
+              </div>
+              <div class="muscle-row" data-muscle="posterior-deltoid">
+                <span>Deltoide Posterior</span>
+                <span class="muscle-track"><span class="muscle-fill" style="--value:55%;--color:#6f7d78;display:block"></span></span>
+                <span class="muscle-level">Moderada</span>
+              </div>
+            </div>
+              <div class="muscle-row" data-muscle="rhomboids">
+                <span>Romboides</span>
+                <span class="muscle-track"><span class="muscle-fill" style="--value:52%;--color:#8a9a92;display:block"></span></span>
+                <span class="muscle-level">Moderada</span>
+              </div>
+              <div class="muscle-row" data-muscle="biceps-brachii">
+                <span>Bíceps Braquial</span>
+                <span class="muscle-track"><span class="muscle-fill" style="--value:64%;--color:#2e8b57;display:block"></span></span>
+                <span class="muscle-level">Moderada</span>
+              </div>
+            <p class="model-note">Demanda muscular relativa estimada por modelo didático documentado. Não representa ativação eletromiográfica medida.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="lab-actions">
+        <div class="panel control-panel">
+          <label class="control-label" for="elbow-trajectory"><span class="control-icon">☰</span>Trajetória dos cotovelos</label>
+          <div class="range-wrap">
+            <input id="elbow-trajectory" type="range" min="0" max="100" value="42" aria-describedby="range-labels">
+            <div class="range-labels" id="range-labels">
+              <span>Mais junto ao tronco</span><span>Mais abertos</span>
+            </div>
+            <div class="execution-switch" role="group" aria-label="Selecionar execução">
+              <button class="execution-button" type="button" data-execution="close">Execução A<br>Cotovelos próximos ao tronco</button>
+              <button class="execution-button" type="button" data-execution="open">Execução B<br>Cotovelos mais abertos</button>
+            </div>
+            <div class="phase-row">
+              <button class="play-button" id="play-movement" type="button" aria-pressed="false">▶ Reproduzir movimento</button>
+              <label>
+                <span class="phase-label">Fase da remada</span>
+                <input id="movement-phase" type="range" min="0" max="100" value="55" aria-label="Fase da remada">
+              </label>
+            </div>
+          </div>
+        </div>
+        <button class="compare-button" id="compare-execution" type="button" aria-expanded="false" aria-controls="comparison-panel">⚖&nbsp; Comparar execução</button>
+      </section>
+
+      <section class="panel comparison" id="comparison-panel" hidden aria-labelledby="comparison-title">
+        <h2 class="panel__title" id="comparison-title">Comparar execução</h2>
+        <div class="comparison__grid">
+          <article class="comparison-card">
+            <h3>Cotovelos próximos ao tronco</h3>
+            <svg viewBox="0 0 360 240" role="img" aria-label="Vista esquemática com cotovelos próximos ao tronco">
+              <circle class="figure-line" cx="180" cy="52" r="30"/>
+              <path class="figure-line" d="M180 84v92M180 104l-58 58M180 104l58 58M122 162l-12 48M238 162l12 48"/>
+              <path class="angle-arc" d="M92 210c58 20 118 20 176 0"/>
+            </svg>
+            <p>Predominância relativa da extensão do ombro e maior participação estimada do latíssimo do dorso.</p>
+          </article>
+          <article class="comparison-card">
+            <h3>Cotovelos mais abertos</h3>
+            <svg viewBox="0 0 360 240" role="img" aria-label="Vista esquemática com cotovelos mais abertos">
+              <circle class="figure-line" cx="180" cy="52" r="30"/>
+              <path class="figure-line" d="M180 84v92M180 104l-92 28M180 104l92 28M88 132l-28 58M272 132l28 58"/>
+              <path class="angle-arc" d="M62 210c78 24 158 24 236 0"/>
+            </svg>
+            <p>Maior participação relativa de deltoide posterior, romboides e trapézio, conforme a trajetória e a retração escapular.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel practical">
+        <div class="practical__icon" aria-hidden="true">◉</div>
+        <div>
+          <h2>Aplicação prática</h2>
+          <p data-practical>Cotovelos mais próximos enfatizam a extensão do ombro e o latíssimo; cotovelos mais abertos aumentam a participação relativa de deltoide posterior, trapézio médio e romboides. O bíceps participa pela flexão do cotovelo nas duas configurações.</p>
+        </div>
+        <div class="practical__brand">
+          <strong>MKS</strong>
+          <span>Biomecânica aplicada<br>para melhores resultados.</span>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

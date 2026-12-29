@@ -1,0 +1,21 @@
+:root {
+  --mks-black: #0b0b0b;
+  --mks-bg: #0b0b0b;
+  --mks-surface: #141414;
+  --mks-surface-2: #171717;
+  --mks-border: #242424;
+  --mks-border-soft: #222222;
+  --mks-text: #ffffff;
+  --mks-muted: #aaaaaa;
+  --mks-muted-2: #888888;
+  --mks-green: #18b15a;
+  --mks-green-bright: #18b15a;
+  --mks-green-dark: #10351f;
+  --mks-blue: #2696d8;
+  --mks-purple: #8b3fd9;
+  --radius-lg: 12px;
+  --radius-md: 12px;
+  --radius-sm: 10px;
+  --shadow-panel: none;
+  --font-sans: Arial, Helvetica, sans-serif;
+}

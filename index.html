@@ -76,7 +76,7 @@ nav a:hover{
 }
 
 .hero-content{
-    max-width:850px;
+    max-width:980px;
 }
 
 .tag{
@@ -101,7 +101,7 @@ h1{
 
 .areas{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(2,1fr);
     gap:15px;
 }
 
@@ -135,7 +135,7 @@ h1{
 }
 
 .area h2{
-    margin-top:50px;
+    margin-top:28px;
     margin-bottom:8px;
     font-size:23px;
 }
@@ -146,6 +146,13 @@ h1{
     color:#888;
 }
 
+
+.area--primary{min-height:240px;padding:32px}
+.area--secondary{min-height:160px;padding:26px}
+.area--lab{display:grid;grid-template-columns:62% 38%;align-items:center;gap:10px}
+.lab-logo{width:155px;max-width:100%;height:auto;justify-self:end}
+.area-action{display:block;margin-top:22px;color:#18b15a;font-size:14px;font-weight:bold}
+@media(max-width:520px){.area--lab{grid-template-columns:1fr}.lab-logo{width:130px;justify-self:start;order:-1}}
 footer{
     text-align:center;
     padding:30px;
@@ -188,6 +195,7 @@ footer{
 
     <ul>
         <li><a href="biblioteca.html">Biblioteca</a></li>
+        <li><a href="laboratorio.html">Laboratório</a></li>
         <li><a href="consultoria.html">Consultoria</a></li>
         <li><a href="industries.html">Industries</a></li>
     </ul>
@@ -215,9 +223,9 @@ footer{
 
         <div class="areas">
 
-            <a href="biblioteca.html" class="area">
+            <a href="biblioteca.html" class="area area--primary">
 
-                <div class="area-number">01</div>
+                <div class="area-number">01 — CONHECIMENTO CIENTÍFICO</div>
 
                 <h2>Biblioteca Científica</h2>
 
@@ -225,13 +233,37 @@ footer{
                     Estudos e conhecimento organizado
                     sobre treinamento e hipertrofia.
                 </p>
+                <span class="area-action">Explorar biblioteca →</span>
 
             </a>
 
 
-            <a href="consultoria.html" class="area">
+            
+            <a href="laboratorio.html" class="area area--primary area--lab">
+                <div>
+                    <div class="area-number">02 — ANÁLISE INTERATIVA</div>
+                    <h2>Laboratório de Biomecânica</h2>
+                    <p>Explore os movimentos, compreenda a mecânica dos exercícios e visualize a participação muscular.</p>
+                    <span class="area-action">Explorar laboratório →</span>
+                </div>
+                <svg class="lab-logo" viewBox="0 0 320 300" role="img" aria-label="Logo do Laboratório de Biomecânica: halter inclinado a 45 graus">
+        <line x1="35" y1="260" x2="300" y2="260" stroke="#d0d0d0" stroke-width="5"/>
+        <line x1="35" y1="260" x2="112" y2="183" stroke="#d0d0d0" stroke-width="5"/>
+        <path d="M185 260 A150 150 0 0 0 141 154" fill="none" stroke="#18b15a" stroke-width="5"/>
+        <text x="202" y="248" fill="#18b15a" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">45°</text>
+        <g transform="rotate(-45 175 145)">
+          <rect x="52" y="78" width="28" height="134" rx="7" fill="#d0d0d0"/>
+          <rect x="88" y="58" width="30" height="174" rx="7" fill="#0b0b0b" stroke="#d0d0d0" stroke-width="3"/>
+          <rect x="118" y="132" width="84" height="26" fill="#18b15a"/>
+          <rect x="202" y="58" width="30" height="174" rx="7" fill="#0b0b0b" stroke="#d0d0d0" stroke-width="3"/>
+          <rect x="240" y="78" width="28" height="134" rx="7" fill="#d0d0d0"/>
+        </g>
+      </svg>
+            </a>
 
-                <div class="area-number">02</div>
+            <a href="consultoria.html" class="area area--secondary">
+
+                <div class="area-number">03</div>
 
                 <h2>Consultoria</h2>
 
@@ -243,9 +275,9 @@ footer{
             </a>
 
 
-            <a href="industries.html" class="area">
+            <a href="industries.html" class="area area--secondary">
 
-                <div class="area-number">03</div>
+                <div class="area-number">04</div>
 
                 <h2>MIKADESH Industries</h2>
 

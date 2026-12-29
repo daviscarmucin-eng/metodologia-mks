@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laboratório de Biomecânica — Metodologia MKS</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;border-bottom:1px solid #222}
+.logo{font-size:20px;font-weight:bold;letter-spacing:1px}.logo span{color:#18b15a}nav ul{display:flex;gap:30px;list-style:none}
+nav a{color:#ccc;text-decoration:none;font-size:14px;font-weight:bold}nav a:hover,nav a.active{color:#18b15a}
+main{max-width:980px;margin:0 auto;padding:56px 20px 70px}
+.hero{display:grid;grid-template-columns:62% 38%;gap:30px;align-items:center;margin-bottom:54px}
+.eyebrow{color:#18b15a;font-size:13px;font-weight:bold;letter-spacing:3px;margin-bottom:18px}
+h1{font-size:54px;line-height:1.05;margin-bottom:20px}.hero p{color:#aaa;font-size:19px;line-height:1.55}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.tag{border:1px solid #242424;border-radius:999px;padding:8px 13px;color:#ccc;font-size:13px}
+.lab-logo{width:250px;max-width:100%;height:auto;justify-self:center}.slogan{text-align:center;color:#ccc;font-weight:bold;line-height:1.35;margin-top:8px}.slogan strong{color:#18b15a}
+h2{font-size:32px;margin-bottom:10px}.section-sub{color:#888;margin-bottom:24px}
+.analysis{display:grid;grid-template-columns:58% 42%;gap:28px;align-items:center;background:#141414;border:1px solid #242424;border-radius:12px;padding:34px;min-height:280px;color:#fff;text-decoration:none;transition:.3s}
+.analysis:hover{transform:translateY(-6px);border-color:#18b15a;background:#171717}
+.kicker{color:#18b15a;font-size:13px;font-weight:bold;letter-spacing:2px;margin-bottom:16px}
+.analysis h3{font-size:36px;margin-bottom:14px}.analysis p{color:#aaa;line-height:1.6}
+.analysis ul{margin:20px 0 0 18px;color:#ccc;line-height:1.8}.action{display:block;margin-top:24px;color:#18b15a;font-weight:bold}
+.preview{width:100%;height:auto}footer{text-align:center;padding:30px;border-top:1px solid #222;color:#777;font-size:13px}
+@media(max-width:800px){nav{flex-direction:column;gap:15px}nav ul{gap:15px;flex-wrap:wrap;justify-content:center}.hero,.analysis{grid-template-columns:1fr}h1{font-size:42px}.lab-logo{width:190px}}
+</style></head><body>
+<nav><div class="logo">METODOLOGIA <span>MKS</span></div><ul>
+<li><a href="biblioteca.html">Biblioteca</a></li><li><a class="active" href="laboratorio.html">Laboratório</a></li>
+<li><a href="consultoria.html">Consultoria</a></li><li><a href="industries.html">Industries</a></li></ul></nav>
+<main><section class="hero"><div><div class="eyebrow">LABORATÓRIO DE BIOMECÂNICA</div>
+<h1>Entenda o movimento por dentro.</h1>
+<p>Análises interativas para visualizar ângulos, trajetórias e participação muscular durante os exercícios.</p>
+<div class="tags"><span class="tag">Análise 2D</span><span class="tag">Trajetórias</span><span class="tag">Participação muscular</span></div></div>
+<div><svg class="lab-logo" viewBox="0 0 320 300" role="img" aria-label="Logo do Laboratório de Biomecânica: halter inclinado a 45 graus">
+        <line x1="35" y1="260" x2="300" y2="260" stroke="#d0d0d0" stroke-width="5"/>
+        <line x1="35" y1="260" x2="112" y2="183" stroke="#d0d0d0" stroke-width="5"/>
+        <path d="M185 260 A150 150 0 0 0 141 154" fill="none" stroke="#18b15a" stroke-width="5"/>
+        <text x="202" y="248" fill="#18b15a" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">45°</text>
+        <g transform="rotate(-45 175 145)">
+          <rect x="52" y="78" width="28" height="134" rx="7" fill="#d0d0d0"/>
+          <rect x="88" y="58" width="30" height="174" rx="7" fill="#0b0b0b" stroke="#d0d0d0" stroke-width="3"/>
+          <rect x="118" y="132" width="84" height="26" fill="#18b15a"/>
+          <rect x="202" y="58" width="30" height="174" rx="7" fill="#0b0b0b" stroke="#d0d0d0" stroke-width="3"/>
+          <rect x="240" y="78" width="28" height="134" rx="7" fill="#d0d0d0"/>
+        </g>
+      </svg><p class="slogan">Conhecimento que constrói<br><strong>resultados.</strong></p></div></section>
+<section><h2>Análises disponíveis</h2><p class="section-sub">Escolha um exercício para explorar sua mecânica de forma interativa.</p>
+<a class="analysis" href="laboratorio/remada-sentada.html"><div><div class="kicker">ANÁLISE 2D · INTERATIVA</div>
+<h3>Remada Sentada</h3><p>Compare trajetórias dos cotovelos e visualize como a mecânica do movimento altera a demanda entre latíssimo do dorso, parte superior das costas e bíceps braquial.</p>
+<ul><li>Trajetória dos cotovelos</li><li>Ângulos do ombro e do cotovelo</li><li>Participação muscular estimada</li></ul>
+<span class="action">Abrir análise →</span></div>
+<svg class="preview" viewBox="0 0 420 300" role="img" aria-label="Representação esquemática da Remada Sentada">
+<line x1="45" y1="262" x2="390" y2="262" stroke="#d0d0d0" stroke-width="4"/>
+<rect x="70" y="225" width="150" height="10" fill="#d0d0d0"/><line x1="95" y1="235" x2="95" y2="262" stroke="#d0d0d0" stroke-width="4"/><line x1="195" y1="235" x2="195" y2="262" stroke="#d0d0d0" stroke-width="4"/>
+<circle cx="175" cy="72" r="34" fill="none" stroke="#d0d0d0" stroke-width="6"/>
+<path d="M175 106 L175 190 L245 215 L285 262" fill="none" stroke="#d0d0d0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 125 L215 165 L300 150" fill="none" stroke="#d0d0d0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175" cy="125" r="9" fill="#0b0b0b" stroke="#18b15a" stroke-width="5"/><circle cx="215" cy="165" r="9" fill="#0b0b0b" stroke="#18b15a" stroke-width="5"/><circle cx="175" cy="190" r="9" fill="#0b0b0b" stroke="#18b15a" stroke-width="5"/>
+<path d="M125 150 A62 62 0 0 0 175 190" fill="none" stroke="#18b15a" stroke-width="5"/>
+<line x1="300" y1="150" x2="370" y2="150" stroke="#d0d0d0" stroke-width="4"/><circle cx="378" cy="150" r="16" fill="none" stroke="#d0d0d0" stroke-width="5"/><circle cx="378" cy="150" r="5" fill="#18b15a"/>
+<path d="M340 105 L300 105 M312 92 L300 105 L312 118" fill="none" stroke="#18b15a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></a></section></main><footer>© 2026 Metodologia MKS • MIKADESH Industries</footer></body></html>
