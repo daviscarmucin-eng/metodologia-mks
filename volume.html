@@ -1,724 +1,148 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
 <meta charset="UTF-8">
-
-<meta
-name="viewport"
-content="width=device-width, initial-scale=1.0"
->
-
-<title>Volume de Treino — Biblioteca Científica</title>
-
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volume — Biblioteca Científica</title>
 <style>
-
-/* =========================
-   CONFIGURAÇÕES GERAIS
-========================= */
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    background:#0b0b0b;
-    color:#fff;
-}
-
-
-/* =========================
-   NAVEGAÇÃO
-========================= */
-
-nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-
-    padding:18px 6%;
-
-    background:#0b0b0b;
-    border-bottom:1px solid #222;
-}
-
-.logo{
-    font-size:20px;
-    font-weight:bold;
-}
-
-.logo span{
-    color:#18b15a;
-}
-
-nav ul{
-    display:flex;
-    gap:30px;
-    list-style:none;
-}
-
-nav a{
-    color:#ccc;
-    text-decoration:none;
-    font-size:14px;
-    font-weight:bold;
-    transition:.3s;
-}
-
-nav a:hover{
-    color:#18b15a;
-}
-
-
-/* =========================
-   CONTEÚDO PRINCIPAL
-========================= */
-
-main{
-    max-width:1200px;
-    margin:auto;
-    padding:90px 20px;
-}
-
-
-.tag{
-    color:#18b15a;
-    font-size:13px;
-    font-weight:bold;
-    letter-spacing:3px;
-    margin-bottom:15px;
-}
-
-
-.back{
-    display:inline-block;
-
-    margin-bottom:35px;
-
-    color:#888;
-
-    text-decoration:none;
-
-    font-size:14px;
-
-    transition:.3s;
-}
-
-.back:hover{
-    color:#18b15a;
-}
-
-
-h1{
-    font-size:58px;
-    margin-bottom:20px;
-}
-
-
-.intro{
-    color:#aaa;
-    font-size:18px;
-    max-width:750px;
-    margin-bottom:60px;
-}
-
-
-/* =========================
-   ESTUDOS
-========================= */
-
-.section-title{
-
-    font-size:14px;
-
-    color:#18b15a;
-
-    letter-spacing:2px;
-
-    margin-bottom:20px;
-}
-
-
-.study-grid{
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(2,1fr);
-
-    gap:15px;
-}
-
-
-.study-card{
-
-    min-height:300px;
-
-    padding:30px;
-
-    background:#141414;
-
-    border:1px solid #242424;
-
-    border-radius:12px;
-
-    display:flex;
-
-    flex-direction:column;
-
-    transition:.3s;
-}
-
-
-.study-card:hover{
-
-    transform:translateY(-6px);
-
-    border-color:#18b15a;
-
-    background:#171717;
-}
-
-
-.number{
-
-    color:#18b15a;
-
-    font-size:13px;
-
-    font-weight:bold;
-
-    margin-bottom:auto;
-}
-
-
-.study-card h2{
-
-    font-size:26px;
-
-    line-height:1.15;
-
-    margin-bottom:14px;
-}
-
-
-.study-type{
-
-    color:#18b15a;
-
-    font-size:13px;
-
-    font-weight:bold;
-
-    margin-bottom:14px;
-}
-
-
-.study-card p{
-
-    color:#999;
-
-    font-size:14px;
-
-    line-height:1.6;
-
-    margin-bottom:25px;
-}
-
-
-.study-link{
-
-    color:#fff;
-
-    text-decoration:none;
-
-    font-size:14px;
-
-    font-weight:bold;
-
-    transition:.3s;
-}
-
-
-.study-link:hover{
-
-    color:#18b15a;
-}
-
-
-/* =========================
-   RODAPÉ
-========================= */
-
-footer{
-
-    text-align:center;
-
-    padding:30px;
-
-    border-top:1px solid #222;
-
-    color:#777;
-
-    font-size:13px;
-}
-
-
-/* =========================
-   RESPONSIVIDADE
-========================= */
-
-@media(max-width:800px){
-
-    nav{
-
-        flex-direction:column;
-
-        gap:15px;
-    }
-
-
-    nav ul{
-
-        gap:15px;
-    }
-
-
-    h1{
-
-        font-size:42px;
-    }
-
-
-    .study-grid{
-
-        grid-template-columns:1fr;
-    }
-
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#0b0b0b;border-bottom:1px solid #222}
+.logo{font-size:20px;font-weight:bold}.logo span{color:#18b15a}
+nav ul{display:flex;gap:30px;list-style:none}nav a{color:#ccc;text-decoration:none;font-size:14px;font-weight:bold;transition:.3s}nav a:hover{color:#18b15a}
+main{max-width:1200px;margin:auto;padding:90px 20px}
+.tag{color:#18b15a;font-size:13px;font-weight:bold;letter-spacing:3px;margin-bottom:15px}
+h1{font-size:58px;margin-bottom:20px}.intro{color:#aaa;font-size:18px;max-width:750px;margin-bottom:50px;line-height:1.6}
+footer{text-align:center;padding:30px;border-top:1px solid #222;color:#777;font-size:13px}
+@media(max-width:800px){nav{flex-direction:column;gap:15px}nav ul{gap:15px}h1{font-size:42px}}
+
+.back{display:inline-block;margin-bottom:35px;color:#888;text-decoration:none;font-size:14px;transition:.3s}.back:hover{color:#18b15a}
+.intro{margin-bottom:40px}
+.search{margin-bottom:35px}.search label{display:block;color:#888;font-size:13px;font-weight:bold;letter-spacing:1px;margin-bottom:10px}
+.search input{width:100%;padding:18px 20px;background:#141414;color:#fff;border:1px solid #292929;border-radius:10px;outline:none;font-size:16px;transition:.3s}
+.search input:focus{border-color:#18b15a}.search-status{color:#888;font-size:14px;margin-top:12px;min-height:20px}
+.section-title{font-size:14px;color:#18b15a;letter-spacing:2px;margin-bottom:20px}
+.study-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.study-card{min-height:300px;padding:30px;background:#141414;border:1px solid #242424;border-radius:12px;display:flex;flex-direction:column;transition:.3s}
+.study-card:hover{transform:translateY(-6px);border-color:#18b15a;background:#171717}
+.study-card[hidden]{display:none}.number{color:#18b15a;font-size:13px;font-weight:bold;margin-bottom:auto}
+.study-card h2{font-size:26px;line-height:1.15;margin-bottom:14px}.study-type{color:#18b15a;font-size:13px;font-weight:bold;margin-bottom:14px}
+.study-card p{color:#999;font-size:14px;line-height:1.6;margin-bottom:25px}
+.study-link{color:#fff;text-decoration:none;font-size:14px;font-weight:bold;transition:.3s}.study-link:hover{color:#18b15a}
+.empty-state{padding:30px;background:#141414;border:1px solid #242424;border-radius:12px;color:#999;font-size:15px;line-height:1.6}
+@media(max-width:800px){.study-grid{grid-template-columns:1fr}}
 
 </style>
-
 </head>
-
-
 <body>
-
-
-<!-- =========================
-     NAVEGAÇÃO
-========================= -->
-
 <nav>
-
-    <div class="logo">
-
-        METODOLOGIA
-        <span>MKS</span>
-
-    </div>
-
-
+    <div class="logo">METODOLOGIA <span>MKS</span></div>
     <ul>
-
-        <li>
-
-            <a href="biblioteca.html">
-                Biblioteca
-            </a>
-
-        </li>
-
-
-        <li>
-
-            <a href="consultoria.html">
-                Consultoria
-            </a>
-
-        </li>
-
-
-        <li>
-
-            <a href="industries.html">
-                Industries
-            </a>
-
-        </li>
-
+        <li><a href="biblioteca.html">Biblioteca</a></li>
+        <li><a href="consultoria.html">Consultoria</a></li>
+        <li><a href="industries.html">Industries</a></li>
     </ul>
-
 </nav>
-
-
-
-<!-- =========================
-     CONTEÚDO
-========================= -->
-
 <main>
-
-
-    <div class="tag">
-
-        01 / BIBLIOTECA CIENTÍFICA
-
+    <div class="tag">01 / BIBLIOTECA CIENTÍFICA</div>
+    <a href="biblioteca.html" class="back">← Voltar para a Biblioteca</a>
+    <h1>Volume</h1>
+    <p class="intro">Estudos e análises sobre séries, frequência, distribuição semanal, relação dose-resposta e hipertrofia muscular.</p>
+    <div class="search">
+        <label for="moduleSearch">PESQUISAR NESTE MÓDULO</label>
+        <input type="search" id="moduleSearch" placeholder="Pesquisar por frequência, séries, distribuição..." autocomplete="off" data-module-search>
+        <div class="search-status" data-search-status aria-live="polite"></div>
     </div>
-
-
-    <a
-    href="biblioteca.html"
-    class="back"
-    >
-
-        ← Voltar para a Biblioteca
-
-    </a>
-
-
-    <h1>
-
-        Volume de Treino
-
-    </h1>
-
-
-    <p class="intro">
-
-        Estudos e análises sobre séries,
-        relação dose-resposta e hipertrofia muscular.
-
-    </p>
-
-
-
-    <!-- =========================
-         ESTUDOS
-    ========================= -->
-
-    <div class="section-title">
-
-        ESTUDOS DISPONÍVEIS
-
+    <div class="section-title">ESTUDOS DISPONÍVEIS</div>
+    <div class="study-grid" data-study-grid>
+        <div class="study-card" data-search="volume séries dose resposta hipertrofia massa muscular">
+            <div class="number">01</div>
+            <h2>Mais séries geram mais hipertrofia?</h2>
+            <div class="study-type">META-ANÁLISE • 2017</div>
+            <p>O aumento do volume semanal realmente produz maiores ganhos musculares?</p>
+            <a href="estudo-volume-01.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="volume limite retornos decrescentes séries diretas indiretas dose resposta">
+            <div class="number">02</div>
+            <h2>Mais volume tem um limite?</h2>
+            <div class="study-type">META-ANÁLISE / META-REGRESSÃO • 2026</div>
+            <p>Em que ponto adicionar séries começa a produzir retornos menores?</p>
+            <a href="estudo-volume-02.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="volume séries faixa 12 20 hipertrofia">
+            <div class="number">03</div>
+            <h2>12, 20 ou mais de 20 séries?</h2>
+            <div class="study-type">REVISÃO SISTEMÁTICA • 2022</div>
+            <p>Existe uma faixa de séries semanais que parece oferecer bons resultados para hipertrofia?</p>
+            <a href="estudo-volume-03.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="volume contar séries quantificação repetições carga falha">
+            <div class="number">04</div>
+            <h2>O que realmente conta como volume?</h2>
+            <div class="study-type">REVISÃO SISTEMÁTICA • 2021</div>
+            <p>Quando falamos em séries por músculo, afinal, o que realmente estamos contando?</p>
+            <a href="estudo-volume-04.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="volume séries 16 24 32 treinados hipertrofia">
+            <div class="number">05</div>
+            <h2>16, 24 ou 32 séries?</h2>
+            <div class="study-type">ENSAIO CLÍNICO • 2022</div>
+            <p>Em praticantes treinados, volumes muito altos realmente produzem mais hipertrofia?</p>
+            <a href="estudo-volume-05.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="volume baixo séries 6 9 18 27 treinados hipertrofia">
+            <div class="number">06</div>
+            <h2>6 a 9 séries semanais são suficientes para hipertrofia?</h2>
+            <div class="study-type">ESTUDO EXPERIMENTAL • 2019</div>
+            <p>Um estudo com indivíduos treinados investigando se um volume semanal relativamente baixo pode gerar hipertrofia muscular.</p>
+            <a href="estudo-volume-06.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="frequência distribuição semanal volume sessões hipertrofia músculo semana">
+            <div class="number">07</div>
+            <h2>Quantas vezes por semana devemos treinar cada músculo?</h2>
+            <div class="study-type">REVISÃO SISTEMÁTICA + META-ANÁLISE • 2019</div>
+            <p>Uma análise sobre a relação entre frequência semanal e hipertrofia muscular.</p>
+            <a href="estudo-frequencia-01.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="frequência volume igual distribuição sessões força hipertrofia">
+            <div class="number">08</div>
+            <h2>A frequência importa quando o volume é igual?</h2>
+            <div class="study-type">ENSAIO CLÍNICO RANDOMIZADO • 2022</div>
+            <p>O que acontece quando diferentes frequências são comparadas mantendo o mesmo volume semanal?</p>
+            <a href="estudo-frequencia-02.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="frequência volume sessão séries limite distribuição hipertrofia">
+            <div class="number">09</div>
+            <h2>Existe um limite para o volume em uma única sessão?</h2>
+            <div class="study-type">REVISÃO SISTEMÁTICA + META-ANÁLISE • 2020</div>
+            <p>Uma análise sobre quanto volume pode ser realizado em uma sessão antes que sua eficiência possa diminuir.</p>
+            <a href="estudo-frequencia-03.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="frequência concentrar espalhar distribuição volume sessões hipertrofia">
+            <div class="number">10</div>
+            <h2>É melhor concentrar ou espalhar o treinamento?</h2>
+            <div class="study-type">ENSAIO CLÍNICO RANDOMIZADO • 2018</div>
+            <p>O que acontece quando o mesmo volume semanal é distribuído em diferentes quantidades de sessões?</p>
+            <a href="estudo-frequencia-04.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="frequência recuperação desempenho força volume distribuição prescrição">
+            <div class="number">11</div>
+            <h2>Frequência, recuperação e desempenho</h2>
+            <div class="study-type">UMBRELLA REVIEW • 2023</div>
+            <p>Como a frequência de treinamento pode influenciar recuperação, força e desempenho.</p>
+            <a href="estudo-frequencia-05.html" class="study-link">→ Ler análise</a>
+        </div>
+        <div class="study-card" data-search="variação exercícios seleção exercícios fixos hipertrofia regional força volume efetivo">
+            <div class="number">12</div>
+            <h2>É melhor manter ou variar os exercícios?</h2>
+            <div class="study-type">REVISÃO SISTEMÁTICA • 2022</div>
+            <p>A variação dos exercícios produz maiores ganhos de hipertrofia e força do que manter uma seleção fixa de exercícios?</p>
+            <a href="estudo-frequencia-06.html" class="study-link">→ Ler análise</a>
+        </div>
     </div>
-
-
-
-    <div class="study-grid">
-
-
-        <!-- ESTUDO 01 -->
-
-        <div class="study-card">
-
-
-            <div class="number">
-
-                01
-
-            </div>
-
-
-            <h2>
-
-                Mais séries geram mais hipertrofia?
-
-            </h2>
-
-
-            <div class="study-type">
-
-                META-ANÁLISE • 2017
-
-            </div>
-
-
-            <p>
-
-                O aumento do volume semanal
-                realmente produz maiores ganhos musculares?
-
-            </p>
-
-
-            <a
-            href="estudo-volume-01.html"
-            class="study-link"
-            >
-
-                → Ler análise
-
-            </a>
-
-
-        </div>
-
-
-
-        <!-- ESTUDO 02 -->
-
-        <div class="study-card">
-
-
-            <div class="number">
-
-                02
-
-            </div>
-
-
-            <h2>
-
-                Mais volume tem um limite?
-
-            </h2>
-
-
-            <div class="study-type">
-
-                META-ANÁLISE / META-REGRESSÃO • 2026
-
-            </div>
-
-
-            <p>
-
-                Em que ponto adicionar séries
-                começa a produzir retornos menores?
-
-            </p>
-
-
-            <a
-            href="estudo-volume-02.html"
-            class="study-link"
-            >
-
-                → Ler análise
-
-            </a>
-
-
-        </div>
-
-
-
-        <!-- ESTUDO 03 -->
-
-        <div class="study-card">
-
-
-            <div class="number">
-
-                03
-
-            </div>
-
-
-            <h2>
-
-                12, 20 ou mais de 20 séries?
-
-            </h2>
-
-
-            <div class="study-type">
-
-                REVISÃO SISTEMÁTICA • 2022
-
-            </div>
-
-
-            <p>
-
-                Existe uma faixa de séries semanais
-                que parece oferecer bons resultados
-                para hipertrofia?
-
-            </p>
-
-
-            <a
-            href="estudo-volume-03.html"
-            class="study-link"
-            >
-
-                → Ler análise
-
-            </a>
-
-
-        </div>
-
-
-
-        <!-- ESTUDO 04 -->
-
-        <div class="study-card">
-
-
-            <div class="number">
-
-                04
-
-            </div>
-
-
-            <h2>
-
-                O que realmente conta como volume?
-
-            </h2>
-
-
-            <div class="study-type">
-
-                REVISÃO SISTEMÁTICA • 2021
-
-            </div>
-
-
-            <p>
-
-                Quando falamos em séries por músculo,
-                afinal, o que realmente estamos contando?
-
-            </p>
-
-
-            <a
-            href="estudo-volume-04.html"
-            class="study-link"
-            >
-
-                → Ler análise
-
-            </a>
-
-
-        </div>
-
-
-
-        <!-- ESTUDO 05 -->
-
-        <div class="study-card">
-
-
-            <div class="number">
-
-                05
-
-            </div>
-
-
-            <h2>
-
-                16, 24 ou 32 séries?
-
-            </h2>
-
-
-            <div class="study-type">
-
-                ENSAIO CLÍNICO • 2022
-
-            </div>
-
-
-            <p>
-
-                Em praticantes treinados,
-                volumes muito altos realmente
-                produzem mais hipertrofia?
-
-            </p>
-
-
-            <a
-            href="estudo-volume-05.html"
-            class="study-link"
-            >
-
-                → Ler análise
-
-            </a>
-
-
-        </div>
-
-       <!-- ESTUDO 06 -->
-
-<div class="study-card">
-
-
-    <div class="number">
-
-        06
-
-    </div>
-
-
-    <h2>
-
-        6 a 9 séries semanais são suficientes para hipertrofia?
-
-    </h2>
-
-
-    <div class="study-type">
-
-        ESTUDO EXPERIMENTAL • 2019
-
-    </div>
-
-
-    <p>
-
-        Um estudo com indivíduos treinados
-        investigando se um volume semanal
-        relativamente baixo pode gerar
-        hipertrofia muscular.
-
-    </p>
-
-
-    <a
-    href="estudo-volume-06.html"
-    class="study-link"
-    >
-
-        → Ler análise
-
-    </a>
-
-
-</div>
-
-    </div>
-
-
+    <div class="empty-state" data-no-results hidden></div>
 </main>
-
-
-
-<!-- =========================
-     RODAPÉ
-========================= -->
-
-<footer>
-
-    © 2026 Metodologia MKS
-
-</footer>
-
-
+<footer>© 2026 Metodologia MKS</footer>
+<script src="biblioteca-search.js"></script>
 </body>
-
 </html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutrição e Suplementação — Biblioteca Científica</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#0b0b0b;border-bottom:1px solid #222}
+.logo{font-size:20px;font-weight:bold}.logo span{color:#18b15a}
+nav ul{display:flex;gap:30px;list-style:none}nav a{color:#ccc;text-decoration:none;font-size:14px;font-weight:bold;transition:.3s}nav a:hover{color:#18b15a}
+main{max-width:1200px;margin:auto;padding:90px 20px}
+.tag{color:#18b15a;font-size:13px;font-weight:bold;letter-spacing:3px;margin-bottom:15px}
+h1{font-size:58px;margin-bottom:20px}.intro{color:#aaa;font-size:18px;max-width:750px;margin-bottom:50px;line-height:1.6}
+footer{text-align:center;padding:30px;border-top:1px solid #222;color:#777;font-size:13px}
+@media(max-width:800px){nav{flex-direction:column;gap:15px}nav ul{gap:15px}h1{font-size:42px}}
+
+.back{display:inline-block;margin-bottom:35px;color:#888;text-decoration:none;font-size:14px;transition:.3s}.back:hover{color:#18b15a}
+.intro{margin-bottom:40px}
+.search{margin-bottom:35px}.search label{display:block;color:#888;font-size:13px;font-weight:bold;letter-spacing:1px;margin-bottom:10px}
+.search input{width:100%;padding:18px 20px;background:#141414;color:#fff;border:1px solid #292929;border-radius:10px;outline:none;font-size:16px;transition:.3s}
+.search input:focus{border-color:#18b15a}.search-status{color:#888;font-size:14px;margin-top:12px;min-height:20px}
+.section-title{font-size:14px;color:#18b15a;letter-spacing:2px;margin-bottom:20px}
+.study-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.study-card{min-height:300px;padding:30px;background:#141414;border:1px solid #242424;border-radius:12px;display:flex;flex-direction:column;transition:.3s}
+.study-card:hover{transform:translateY(-6px);border-color:#18b15a;background:#171717}
+.study-card[hidden]{display:none}.number{color:#18b15a;font-size:13px;font-weight:bold;margin-bottom:auto}
+.study-card h2{font-size:26px;line-height:1.15;margin-bottom:14px}.study-type{color:#18b15a;font-size:13px;font-weight:bold;margin-bottom:14px}
+.study-card p{color:#999;font-size:14px;line-height:1.6;margin-bottom:25px}
+.study-link{color:#fff;text-decoration:none;font-size:14px;font-weight:bold;transition:.3s}.study-link:hover{color:#18b15a}
+.empty-state{padding:30px;background:#141414;border:1px solid #242424;border-radius:12px;color:#999;font-size:15px;line-height:1.6}
+@media(max-width:800px){.study-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<nav>
+    <div class="logo">METODOLOGIA <span>MKS</span></div>
+    <ul>
+        <li><a href="biblioteca.html">Biblioteca</a></li>
+        <li><a href="consultoria.html">Consultoria</a></li>
+        <li><a href="industries.html">Industries</a></li>
+    </ul>
+</nav>
+<main>
+    <div class="tag">03 / BIBLIOTECA CIENTÍFICA</div>
+    <a href="biblioteca.html" class="back">← Voltar para a Biblioteca</a>
+    <h1>Nutrição e Suplementação</h1>
+    <p class="intro">Estudos e análises sobre proteínas, energia, suplementação e desempenho.</p>
+    <div class="search">
+        <label for="moduleSearch">PESQUISAR NESTE MÓDULO</label>
+        <input type="search" id="moduleSearch" placeholder="Pesquisar por proteína, creatina, energia..." autocomplete="off" data-module-search>
+        <div class="search-status" data-search-status aria-live="polite"></div>
+    </div>
+    <div class="section-title">ESTUDOS DISPONÍVEIS</div>
+    <div class="study-grid" data-study-grid>
+<div class="empty-state" data-empty-state>Nenhum estudo publicado neste módulo ainda.</div>
+    </div>
+    <div class="empty-state" data-no-results hidden></div>
+</main>
+<footer>© 2026 Metodologia MKS</footer>
+<script src="biblioteca-search.js"></script>
+</body>
+</html>
